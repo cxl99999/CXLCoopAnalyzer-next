@@ -7,7 +7,7 @@
 
 CXL Coop Analyzer (CCA) helps you review StarCraft II Co-op replays and compare both commanders during a mission. Extract the ZIP and launch the app. CCA reads local match data and displays it in a separate overlay. It does not change game files or in-game values, inject code, access SC2 process memory or issue orders for you.
 
-The Windows package includes both English and Simplified Chinese. Choose **English** at startup or click **EN** in the lower left to switch languages.
+The Windows package includes English and Simplified Chinese text and voice alerts. Choose **English** at startup or click **EN** in the lower left to switch languages.
 
 [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
@@ -20,12 +20,53 @@ The Windows package includes both English and Simplified Chinese. Choose **Engli
 
 This build is unsigned. If Windows reports an unknown publisher, verify the ZIP against the SHA-256 on the release page. The in-app update checker still tracks the original repository. For the latest builds in this series, use [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest).
 
-## What to try
+## During a mission
 
-- **Inside a mission** · Compare damage dealt and taken, recovery received, and resources. SC2 usually supplies snapshots every 30 seconds of game time. Check the timestamp on the results card because the last sample can precede the end of the mission.
-- **Opening practice** · Follow the game clock or step through a build manually. Use Ctrl+Alt+X to toggle the panel and Ctrl+Alt+C to change routes, unless you have remapped them. Advice covers 18 commanders, their prestiges and upgrades.
-- **Alerts** · Tychus speaks for Terran, Karax for Protoss and Abathur for Zerg. Automatic attack warnings require Darkness or Afraid of the Dark. Objective timers, mutator tracking and custom timers work independently.
-- **After a game** · Scrub a timeline, compare matches, inspect ally contributions, and estimate production time saved. Check weekly mutations, player history, and reconstructed Brutal+ mutators. BBX contributed the Brutal+ seed reconstruction algorithm.
+| What you want to do | How CCA helps |
+| --- | --- |
+| Compare both players | Cumulative damage, damage in the last 30 seconds, damage taken, kills and recovery received. Turn on resource totals and estimated trade values separately. If you play both accounts on one PC, you can pick your slot. |
+| Practice an opening | Follow the clock or step back, advance and restart at your own pace. Browse **46 builds for all 18 commanders**. Compare typical timings with 76 replay examples from the Aida Cup community. Check the army at 5 and 8 minutes. Player names are masked. The examples cover 52 commander and prestige combinations. The rest use general guidance. |
+| Plan your upgrades | Check weapon and armor research, commander tech and prestige tips for all **72 combinations** from P0 to P3. When CCA recognizes your Outlaws, it recommends gear based on your squad, purchases and the enemy army. Tychus P2 skips ultimate gear. |
+| Prepare for the next objective | Track mission events across 15 maps. On Oblivion Express, check which track to cover. On Dead of Night, see when to pull back. Timers adjust to mission progress where possible. **Automatic attack wave warnings only appear with Darkness or Afraid of the Dark.** |
+| Adapt to the enemy | Identify the enemy composition when match data allows, or narrow down 19 possibilities by entering units you’ve seen. Track active mutators, correct individual timers and set your own reminders by mission, commander and direction. |
+
+### Which numbers can I trust?
+
+- **Live stats are estimates.** SC2 usually writes a snapshot every 30 seconds of game time. The results card shows the last usable sample, which can miss the end of a fight. The large damage figure is cumulative. Use **Best 60s** on the timeline to revisit a burst of damage.
+- **Recovery goes to the recipient.** If Swann repairs Karax’s Carrier, the Carrier’s owner gets the recovery. CCA can show healing provided to an ally when it can identify a single source, such as a Science Vessel. A Defensive Matrix record alone can’t tell you how much damage it absorbed.
+- **Production time adds up across queues.** Review the extra work done during Chrono Boost, Chrono Field and Chrono Wave, including supported Nova and Han & Horner charge pools. Ten queues can each save a minute at the same time.
+- **Replay damage analysis is optional.** It launches your installed copy of SC2 in the background to measure damage to key targets from both players’ perspectives. Allow several minutes and about 2–5 GB of RAM. Checking local post-game summaries for ability stats is a separate option that doesn’t launch SC2.
+
+## Replays, allies and weekly mutations
+
+- **Games** fills in missing replays when you reopen CCA. Filter by date, region, difficulty or result. Select a match to review kills by unit, objectives, supply, army value and income. Reopen the results overlay or save a transparent PNG.
+- **Ally info** shows your shared record, win rate, kill shares, effective actions per minute (EPM) and notes. The optional 1–5 estimate compares contributions in your games together. A confidence label tells you how much evidence there is.
+- **Players** groups previous names by account and keeps separate players who share a name. Correct which accounts belong to you or open an ally card directly from an expanded row.
+- **Statistics → My performance** compares your kill share and EPM with allies who played the same commander. You can exclude matches under four minutes from player comparisons without deleting those matches.
+- **Weeklies** tracks clears across 182 challenge definitions. Search in English or Chinese and filter for challenges you still need. Combinations found only in replays are listed separately.
+- **Brutal+** can reconstruct the mutators on a first attempt when the replay and game version support it. CCA flags uncertain results and can check them against evidence from an optional replay analysis. Thanks to BBX for the seed reconstruction algorithm.
+
+## Make the overlay your own
+
+Choose **Modern CCA** for side-by-side stats, **Classic CCA** for three columns or **Old SCO** for a large kill-share bar and stacked unit lists. Adjust scale, opacity and colors, hide mastery details or move the damage panel to another corner. If the overlay is hidden behind SC2, use **Options → Graphics → Windowed (Fullscreen)** in the game.
+
+| Control | Action |
+| --- | --- |
+| `Ctrl+\` | Show or hide the results overlay by default |
+| `Ctrl+Alt+X` | Show or hide the opening guide |
+| `Ctrl+Alt+C` | Switch builds while the guide is open |
+| **Games → Click-through** | Switch to Interactive mode to use the panels. Clicks in transparent areas still reach the game. |
+| **Settings → Hotkeys → Show quick start** | Choose a layout and turn individual features on or off. You can also assign keys for practice steps, timers and the damage panel under Hotkeys. |
+
+| Your commander’s race | Opening advisor | Voice alerts |
+| --- | --- | --- |
+| Terran | Tychus | Tychus |
+| Protoss | Zeratul | Karax |
+| Zerg | Abathur | Abathur |
+
+The 42 local clips cover seven kinds of reminders in two languages. Preview each race, adjust the volume, mute categories or use a system voice or your own voice pack. A fresh install enables live stats, openings and reminders. Saving up to 12 timelines locally, detailed contribution reports, SCV repair checks, summary lookup and automatic replay damage analysis are opt-in.
+
+[See everything added since the last video](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-en) · [Watch the earlier walkthrough in Mandarin](https://www.bilibili.com/video/BV1z9SwzmExh/)
 
 ## How it works
 
@@ -45,10 +86,14 @@ A separate engine analyzes replays, SC2’s local game clock and temporary sync 
 
 Device and match uploads go to `https://api.cxlcoop.com` over HTTPS and pause while loading or playing. Those uploads exclude replay files, chat, player notes, file paths, Windows usernames, computer names, hardware serial numbers, MAC addresses and hotkeys.
 
-The contribution ranking uses uploaded match records. **Ranking anonymity changes what people see.** An ally may independently submit the same match. You can turn off either upload or use **Stop uploading and delete my data** to request removal of this installation’s uploads. Records referenced by other players may remain. Update checks and manual feedback are separate.
+The contribution leaderboard uses uploaded match records. **Anonymous mode hides your displayed name.** It doesn’t remove names or account IDs from uploads. The preference syncs when device statistics are enabled. An ally may independently submit the same match. You can turn off either upload or use **Stop uploading and delete my data** to request removal of this installation’s uploads. Records referenced by other players may remain. Update checks and manual feedback are separate.
+
+## Project history
+
+The [earlier CCA series](https://github.com/cxl99999/CXLCoopAnalyzer/tree/v2026.12.26.2) grew out of FluffyMaguro’s StarCraft II Co-op Overlay (SCO). Its source and GPL-3.0 license remain in the original repository. This edition uses a separate Rust engine and ships under the [license for this edition](LICENSE.txt). When upgrading, extract the new package into its own folder. Leave the old Python runtime in the old folder.
 
 ## Distribution and support
 
-Use **Feedback** in the app for reports. Include the mission, commanders and game time if a number looks wrong.
+Use **Feedback** in the app for reports. You can paste or attach up to three screenshots. Include the mission, commanders and game time if a number looks wrong.
 
 This repository hosts the Windows builds and documentation. CCA is free to use under a proprietary license. See [License](LICENSE.txt) and [Third-party notices](THIRD_PARTY_NOTICES.md). Voice playback is local. Of the 42 alerts, 36 are AI-generated and six use original or processed game recordings. Please respect the rights of the original creators. StarCraft II and its names and artwork belong to Blizzard Entertainment. CCA is independent and has no Blizzard endorsement.
