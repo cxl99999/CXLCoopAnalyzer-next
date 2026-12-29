@@ -1,20 +1,24 @@
 # CXL Coop Analyzer
 
-| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29#user-content-cca-20261229-en) | [Download for Windows x64](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29/CXLCoopAnalyzer_2026.12.29.zip) |
+| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-en) | [Download for Windows x64](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29.2/CXLCoopAnalyzer_2026.12.29.2.zip) |
 | :---: | :---: | :---: | :---: |
 
-**A free replay analyzer and in-game overlay for StarCraft II Co-op.** Compare both commanders during a mission, follow an opening, and review the match with your ally. One portable download includes English and Simplified Chinese menus and voice alerts.
+**Free to use. Portable. No changes to in-game data.**
+
+CXL Coop Analyzer (CCA) helps you review StarCraft II Co-op replays and compare both commanders during a mission. Extract the ZIP and launch the app. CCA reads local match data and displays it in a separate overlay. It does not change game files or in-game values, inject code, access SC2 process memory or issue orders for you.
+
+The Windows package includes both English and Simplified Chinese. Choose **English** at startup or click **EN** in the lower left to switch languages.
 
 [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
 ## Start playing
 
-1. Close any earlier copy. Download **CXLCoopAnalyzer_2026.12.29.zip** from [this release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29). The automatic source archives contain documentation only.
+1. Close any earlier copy. Download **CXLCoopAnalyzer_2026.12.29.2.zip** from [this release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2). The automatic source archives contain documentation only.
 2. Extract the entire ZIP to a new folder. Run `CXLCoopAnalyzer.exe`. Keep the companion engine `cca-backend.exe` and the `Voices` folder beside it. Windows 10 or 11 x64 and Microsoft Edge WebView2 are required. No installer or Python is needed.
 3. In **Quick start**, choose Modern CCA, Classic CCA or Old SCO. You can turn off individual panels and reminders at any time. **Voice & preview → Race voices** lets you preview both languages. In a match the voice follows the interface language.
 4. Start CCA before a mission and leave it open through the results screen. Local settings and history stay in `%LOCALAPPDATA%\CXLCoopAnalyzer` when you replace the program files.
 
-This build is unsigned. If Windows reports an unknown publisher, verify the ZIP against the SHA-256 on the release page. The in-app updater checks the public channel. For builds shared here, use [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest).
+This build is unsigned. If Windows reports an unknown publisher, verify the ZIP against the SHA-256 on the release page. The in-app update checker still tracks the original repository. For the latest builds in this series, use [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest).
 
 ## What to try
 
@@ -25,7 +29,7 @@ This build is unsigned. If Windows reports an unknown publisher, verify the ZIP 
 
 ## How it works
 
-CCA reads the local game clock, temporary sync files and replays. A separate analysis engine feeds an independent overlay. CCA does not inject code into SC2, read or write game process memory, or play for you. Optional post-game replay analysis may launch SC2 separately. Follow the rules of your game and any event you enter.
+A separate engine analyzes replays, SC2’s local game clock and temporary sync files. Settings and match history stay in your Windows profile. Enabling Start with Windows changes your startup settings. Optional post-game replay analysis may launch SC2 separately. Follow the rules of your game and any event you enter.
 
 <a id="data-upload-english"></a>
 
@@ -47,4 +51,4 @@ The contribution ranking uses uploaded match records. **Ranking anonymity change
 
 Use **Feedback** in the app for reports. Include the mission, commanders and game time if a number looks wrong.
 
-This private repository distributes the proprietary application and documentation. See [License](LICENSE.txt) and [Third-party notices](THIRD_PARTY_NOTICES.md). Voice playback is local. Of the 42 alerts, 36 are AI-generated and six use original or processed game recordings. Please do not redistribute the review package. StarCraft II and its names and artwork belong to Blizzard Entertainment. CCA is independent and has no Blizzard endorsement.
+This repository hosts the Windows builds and documentation. CCA is free to use under a proprietary license. See [License](LICENSE.txt) and [Third-party notices](THIRD_PARTY_NOTICES.md). Voice playback is local. Of the 42 alerts, 36 are AI-generated and six use original or processed game recordings. Please respect the rights of the original creators. StarCraft II and its names and artwork belong to Blizzard Entertainment. CCA is independent and has no Blizzard endorsement.

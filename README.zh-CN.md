@@ -1,20 +1,24 @@
 # CXL Coop Analyzer
 
-| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29#user-content-cca-20261229-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29/CXLCoopAnalyzer_2026.12.29.zip) |
+| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29.2/CXLCoopAnalyzer_2026.12.29.2.zip) |
 | :---: | :---: | :---: | :---: |
 
-**免费的《星际争霸 II》合作任务录像分析工具和游戏内叠加层。** 局中对照双方表现，跟着游戏时间练开局，打完再和队友一起复盘。一个便携包同时提供中英文界面和语音。
+**免费使用，绿色免安装，不修改任何游戏内数据。**
+
+CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和局内叠加层工具。完整解压后即可运行。CCA 读取本机对局数据，在独立悬浮窗显示双方表现。不修改游戏文件或局内数值，不向游戏注入代码，不读写游戏进程内存，不代替玩家操作。
+
+同一份 Windows 便携包提供中英文界面和语音。首次启动可选择语言，之后可在主窗口左下角随时切换。
 
 [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
 ## 开始使用
 
-1. 退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29#user-content-cca-20261229-zh)下载 **CXLCoopAnalyzer_2026.12.29.zip**。GitHub 自动生成的源码包只有文档。
+1. 退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-zh)下载 **CXLCoopAnalyzer_2026.12.29.2.zip**。GitHub 自动生成的源码包只有文档。
 2. 完整解压到新文件夹，运行 `CXLCoopAnalyzer.exe`。同目录的 `cca-backend.exe` 是分析引擎，请一并保留 `Voices` 文件夹。需要 Windows 10 或 11 x64 和 Microsoft Edge WebView2。免安装，无需 Python。
 3. 在「快速上手」中选择 Modern CCA、Classic CCA 或 Old SCO。面板和提醒随时可单独开关。「语音与试听 → 按种族播报」支持分别试听中英文，局中跟随界面语言。
 4. 进入任务前打开 CCA，保持运行到结算。升级时只更换程序文件，本机设置与历史保存在 `%LOCALAPPDATA%\CXLCoopAnalyzer`。
 
-本版未做代码签名。如果 Windows 提示未知发布者，请先核对发布页列出的 SHA-256。内置更新检查沿用公开渠道，本仓库的版本请从[本仓库发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest)下载。
+本版未做代码签名。如果 Windows 提示未知发布者，请先核对发布页列出的 SHA-256。内置更新检查仍指向原仓库。这个系列的最新版本请从[本仓库发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest)下载。
 
 ## 建议先试试
 
@@ -25,7 +29,7 @@
 
 ## 运行原理
 
-CCA 读取本机游戏时钟、临时同步文件和录像，独立引擎分析后交给悬浮窗显示。不向游戏注入代码，不读写游戏进程内存，不代替玩家操作。可选的战后录像复测可能另行启动 SC2。请遵守游戏及赛事规则。
+独立引擎读取本机游戏时钟、临时同步文件和录像。设置与历史会写入本机，开启随 Windows 启动后会配置启动项。可选的战后录像复测可能另行启动 SC2。请遵守游戏及赛事规则。
 
 <a id="data-upload"></a>
 
@@ -47,4 +51,4 @@ CCA 读取本机游戏时钟、临时同步文件和录像，独立引擎分析�
 
 请通过程序内「反馈」报告问题。涉及数字时，附上地图、双方指挥官和游戏时间，便于核对。
 
-本私有仓库提供专有软件的成品与文档。请参阅[许可](LICENSE.txt)和[第三方声明](THIRD_PARTY_NOTICES.md)。语音均在本机播放，42 条提醒中 36 条由 AI 合成，6 条使用游戏原声或处理版。本包供内部审阅，请勿公开转发。《星际争霸 II》及相关名称、美术资源归暴雪娱乐所有。CCA 独立开发，未获暴雪官方背书。
+本仓库提供可免费下载的 Windows 程序和文档。CCA 采用专有许可。请参阅[许可](LICENSE.txt)和[第三方声明](THIRD_PARTY_NOTICES.md)。语音均在本机播放，42 条提醒中 36 条由 AI 合成，6 条使用游戏原声或处理版。第三方素材权利归原权利人所有。《星际争霸 II》及相关名称、美术资源归暴雪娱乐所有。CCA 独立开发，未获暴雪官方背书。

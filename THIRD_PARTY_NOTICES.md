@@ -124,7 +124,7 @@ CXL COOP: I have read and agree to all of the above.  Date: 2026/12/26
 
 ## Blizzard Entertainment
 
-**s2protocol** (replay format: protocol tables and decoding rules). MIT License.
+**s2protocol** (replay format, protocol tables and decoding rules). MIT License.
 
 ````text
 Copyright (c) 2013, 2017 Blizzard Entertainment
@@ -148,7 +148,31 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-**s2client-proto** (message layout of the game client's local interface, used for the hidden playback). MIT License.
+**s2protocol version files** (Blizzard/s2protocol, c4dfa0ae09b996c4764832d42cce7aa6e0141a68).
+
+````text
+Copyright (c) 2015-2017 Blizzard Entertainment
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+````
+
+**s2client-proto** (message layout of the game client's local interface). MIT License.
 
 ````text
 Copyright (c) 2017 Blizzard Entertainment
@@ -203,6 +227,171 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
+
+## Microsoft WebView2 Loader and Rust bindings
+
+**webview2-com 0.39.1, webview2-com-sys 0.39.1, webview2-com-macros 0.8.1** (MIT)
+
+````text
+MIT License
+
+Copyright (c) 2021 Bill Avery
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+````
+
+**WebView2LoaderStatic.lib** from Microsoft.Web.WebView2 1.0.3800.47 (x64).
+
+https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.3800.47
+
+````text
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * The name of Microsoft Corporation, or the names of its contributors 
+may not be used to endorse or promote products derived from this
+software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+````
+
+### Microsoft.Web.WebView2 SDK notices
+
+````text
+NOTICES AND INFORMATION
+Do Not Translate or Localize
+
+This software incorporates material from third parties. Microsoft makes certain
+open source code available at https://3rdpartysource.microsoft.com, or you may
+send a check or money order for US $5.00, including the product name, the open
+source component name, and version number, to:
+
+Source Code Compliance Team
+Microsoft Corporation
+One Microsoft Way
+Redmond, WA 98052
+USA
+
+Notwithstanding any other terms, you may reverse engineer this software to the
+extent required to debug changes to any libraries licensed under the GNU Lesser
+General Public License.
+
+----------------------------------------------------------------
+
+Antlr3.Runtime 3.5.2-rc1 - BSD 3-Clause
+
+[The "BSD license"]
+Copyright (c) 2011 The ANTLR Project
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived from
+    this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---------------------------------------------------------
+
+---------------------------------------------------------
+
+StringTemplate4 4.0.9-rc1 - BSD 3-Clause
+
+[The "BSD license"]
+Copyright (c) 2011 The ANTLR Project
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived from
+    this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---------------------------------------------------------
+````
+
+## MPL 2.0 source code / MPL 2.0 源码
+
+以下组件的对应版本源码可通过下列链接免费获取。清单也包含构建工具依赖。源码适用下文的 MPL 2.0。
+
+Source archives for the MPL components, including build dependencies, are freely available below.
+The source is licensed under the Mozilla Public License 2.0 reproduced below.
+
+- cssparser 0.38.0 — https://static.crates.io/crates/cssparser/cssparser-0.38.0.crate
+- cssparser-macros 0.7.1 — https://static.crates.io/crates/cssparser-macros/cssparser-macros-0.7.1.crate
+- dtoa-short 0.3.5 — https://static.crates.io/crates/dtoa-short/dtoa-short-0.3.5.crate
+- option-ext 0.2.0 — https://static.crates.io/crates/option-ext/option-ext-0.2.0.crate
+- selectors 0.41.0 — https://static.crates.io/crates/selectors/selectors-0.41.0.crate
 
 ## Rust crates
 
@@ -802,7 +991,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <http://unlicense.org/>
 ````
 
-**alloc-no-stdlib 3.0.0 (LICENSE), brotli 9.1.5 (LICENSE.BSD-3-Clause), brotli-decompressor 6.4.2 (LICENSE)**
+**alloc-no-stdlib 3.0.0 (LICENSE), alloc-stdlib 0.3.0 (upstream LICENSE), brotli 9.1.5 (LICENSE.BSD-3-Clause), brotli-decompressor 6.4.2 (LICENSE)**
 
 ````text
 Copyright (c) 2016 Dropbox, Inc.
@@ -3752,7 +3941,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-**cssparser 0.38.0 (LICENSE), cssparser-macros 0.7.1 (LICENSE)**
+**cssparser 0.38.0 (LICENSE), cssparser-macros 0.7.1 (LICENSE), selectors 0.41.0 (MPL-2.0)**
 
 ````text
 Mozilla Public License Version 2.0
@@ -9381,7 +9570,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/tao.git
 Creator: Person: Daniel Thompson-Yvetot
 ````
 
-**tauri 2.13.0 (LICENSE-MIT), tauri-build 2.8.0 (LICENSE-MIT), tauri-codegen 2.8.0 (LICENSE-MIT), tauri-macros 2.8.0 (LICENSE-MIT), tauri-plugin-global-shortcut 2.4.1 (LICENSE_MIT), tauri-runtime 2.13.0 (LICENSE-MIT), tauri-runtime-wry 2.13.0 (LICENSE-MIT), tauri-utils 2.11.0 (LICENSE-MIT)**
+**tauri 2.13.0 (LICENSE-MIT), tauri-build 2.8.0 (LICENSE-MIT), tauri-codegen 2.8.0 (LICENSE-MIT), tauri-macros 2.8.0 (LICENSE-MIT), tauri-plugin 2.8.0 (upstream LICENSE-MIT), tauri-plugin-global-shortcut 2.4.1 (LICENSE_MIT), tauri-runtime 2.13.0 (LICENSE-MIT), tauri-runtime-wry 2.13.0 (LICENSE-MIT), tauri-utils 2.11.0 (LICENSE-MIT)**
 
 ````text
 MIT License
@@ -10763,5 +10952,3 @@ freely, subject to the following restrictions:
 
 3. This notice may not be removed or altered from any source distribution.
 ````
-
-Crates without a licence file in their package (licence as stated in the table): alloc-stdlib 0.3.0, selectors 0.41.0, tauri-plugin 2.8.0, webview2-com 0.39.1, webview2-com-macros 0.8.1, webview2-com-sys 0.39.1

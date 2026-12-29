@@ -2,24 +2,27 @@ CXL Coop Analyzer — 许可协议 / License
 Copyright (c) 2026 CXL. 保留所有权利。 All rights reserved.
 
 【中文】
-1. 本软件是专有软件，不是开源软件，著作权归 CXL 所有。本协议没有明确给出的权利，均由著作权人保留。
+1. 本软件以专有许可分发。CXL 保留其自有部分中未明确授予的权利。第三方内容的权利归各自权利人所有。
 2. 你可以免费安装和使用本软件，也可以把完整、未经修改的程序包免费转给他人。
 3. 不得分发修改过的副本，也不得把本软件或其中的任何部分用于收费转售。
 4. 在法律允许作出这种限制的范围内，不得对本软件进行反向工程、反编译或反汇编。
 5. 本软件按“现状”提供，不附带任何明示或默示的保证。在法律允许的范围内，作者不对使用或无法使用本软件造成的任何损失负责。
-6. 本软件包含的第三方内容及其许可见 THIRD_PARTY_NOTICES.md。《星际争霸 II》及其美术、图标和名称属于暴雪娱乐；本软件与暴雪娱乐没有关联，也未获其认可。
+6. 第三方内容适用各自的许可。就该部分而言，第三方许可优先于本协议，以上限制不减损第三方许可授予的任何权利。许可声明及 MPL 组件源码获取方式见 THIRD_PARTY_NOTICES.md。
+7. 《星际争霸 II》及其美术、图标和名称属于暴雪娱乐。本软件与暴雪娱乐没有关联，也未获其认可。
 
 [English]
-1. This software is proprietary. It is not open source. Copyright belongs to CXL. All rights not expressly
-   granted here are reserved.
+1. This software is distributed under a proprietary licence. CXL reserves all rights in its own material
+   not expressly granted here. Third-party rights belong to their respective holders.
 2. You may install and use the software free of charge, and you may pass the complete, unmodified package on to
    others free of charge.
 3. You may not distribute modified copies, and you may not resell the software or any part of it.
 4. Where the law allows this restriction, you may not reverse engineer, decompile or disassemble the software.
 5. The software is provided "as is", without warranty of any kind, express or implied. To the extent the law
    allows, the author is not liable for any damage arising from the use of, or the inability to use, the software.
-6. Third-party material in this software and its licences are listed in THIRD_PARTY_NOTICES.md. StarCraft II and
-   its artwork, icons and names are property of Blizzard Entertainment. This software is not affiliated with or
-   endorsed by Blizzard Entertainment.
+6. Third-party material is governed by its own licences. Those licences take precedence over this agreement
+   for that material. The restrictions above do not limit any rights granted by those licences.
+   See THIRD_PARTY_NOTICES.md for licence notices and access to the source code of MPL components.
+7. StarCraft II and its artwork, icons and names are property of Blizzard Entertainment.
+   This software is not affiliated with or endorsed by Blizzard Entertainment.
 
 如两种语言的文本有出入，以中文文本为准。 If the two texts differ, the Chinese text prevails.
