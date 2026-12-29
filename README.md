@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.3#user-content-cca-20261229-3-en) | [Download for Windows x64](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29.3/CXLCoopAnalyzer_2026.12.29.3.zip) |
+| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.7#user-content-cca-20261230-7-en) | [Download for Windows x64](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.7/CXLCoopAnalyzer_2026.12.30.7.zip) |
 | :---: | :---: | :---: | :---: |
 
 **Free to use. Portable. No changes to in-game data.**
@@ -11,7 +11,17 @@ The Windows package includes English and Simplified Chinese text and voice alert
 
 [Screenshots](#user-content-screenshots) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## What’s new in 2026.12.29.3
+## What’s new in 2026.12.30.7
+
+The opening panel now has a **Brief / Full** button with its shortcut written on it. Click it during a match or press **Ctrl+Alt+B**. You don’t need Interactive mode. Only the button takes the mouse, and the rest of the panel stays click-through. CCA saves your choice.
+
+**Modern CCA** is the default layout on a fresh install, and the 25 in-game options in Quick start are on by default. Turn off any you don’t need. Automatic replay measurement, device statistics, match uploads and error reports stay off until you enable them.
+
+Press **Ctrl+]** to hide or restore live stats and tactics together. Press **Ctrl+Alt+L** to arrange the four panels, even before a match. The ally card shows the estimate band and average kill-share bar in all three layouts.
+
+Army tips keep a general recommendation next to the advice for the confirmed enemy composition. Voice countdowns allow for the time it takes to say the opening phrase. **Ally healing & shields** counts only effects that land on your ally’s units and stays blank when CCA can’t attribute them.
+
+### Since 2026.12.29.3
 
 On one screen, the compact panels show both players’ damage and recovery totals plus your commander’s current and next opening steps. Turn off **Compact damage panel** or **Compact opening panel** to expand either one.
 
@@ -21,20 +31,20 @@ Browse 72 army guides for all 18 commanders. A gold banner highlights upgrade su
 
 ## Start playing
 
-1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.29.3.zip** from [this release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.3). Choose the Windows ZIP under Assets.
-2. Extract the entire ZIP to a new folder. Run `CXLCoopAnalyzer.exe`. Keep the companion engine `cca-backend.exe` and the `Voices` folder beside it. Windows 10 or 11 x64 and Microsoft Edge WebView2 are required. No installer or Python is needed.
-3. In **Quick start**, choose Modern CCA, Classic CCA or Old SCO. You can turn off individual panels and reminders at any time. **Voice & preview → Race voices** lets you preview both languages. In a match the voice follows the interface language.
+1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.7.zip** from [this release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.7). Choose the Windows ZIP under Assets.
+2. Extract the entire ZIP to a new folder. Run `CXLCoopAnalyzer.exe`. Keep the companion engine `cca-backend.exe` beside it. Voices are built into the program, so the package has no separate `Voices` folder. Windows 10 or 11 x64 and Microsoft Edge WebView2 are required. No installer or Python is needed.
+3. **Quick start** opens with Modern CCA selected. Switch to Classic CCA or Old SCO if you prefer. You can turn off individual panels and reminders at any time. **Voice & preview → Race voices** lets you preview both languages. In a match the voice follows the interface language.
 4. Start CCA before a mission and leave it open through the results screen. Local settings and history stay in `%LOCALAPPDATA%\CXLCoopAnalyzer` when you replace the program files.
 
 By default, **×** hides the main window and CCA keeps running. Click the tray icon to bring it back, or right-click and choose **Quit**. Upgrading keeps your saved settings.
 
-If Windows reports an unknown publisher, compare the ZIP’s SHA-256 with the value on the release page. Version 2026.12.29.3 checks [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest) for updates.
+If Windows reports an unknown publisher, compare the ZIP’s SHA-256 with the value on the release page. Since 2026.12.29.3, CCA checks [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest) for updates.
 
 <a id="screenshots"></a>
 
 ## CCA in action
 
-**2026.12.29.3** · Select any image to enlarge it. Compare the compact and expanded panels using Kerrigan’s opening.
+Screenshots from **2026.12.29.3**. Select any image to enlarge it. Compare the compact and expanded panels using Kerrigan’s opening. Since 2026.12.30.7 the opening panel also carries the **Brief / Full** button.
 
 ### Compact view
 
@@ -48,9 +58,9 @@ Expand one panel or both, even on a single display. The score panel can show rec
 
 <p align="center"><a href="docs/screenshots/en/expanded.png"><img src="docs/screenshots/en/expanded.png" alt="Kerrigan’s build timings and Abathur’s advice alongside recent damage, kills, damage taken, resources and the next train."></a></p>
 
-### Interactive mode
+### Moving the panels
 
-On the Games page, switch from **Click-through** to **Interactive**. Drag a panel by its top bar. Double-click the bar to reset that panel or choose **Settings → Overlay → Reset panel positions** to reset both. Turn **Click-through** back on to play.
+Press **Ctrl+Alt+L**, or choose **Edit layout** in Games or **Settings → Overlay**. Drag a panel to move it and scroll over it to resize it. Hold Shift while dragging to move all panels together. Double-click a panel’s drag bar to reset it. Press **Ctrl+Alt+L** again to lock the layout and return to click-through. You can also switch from **Click-through** to **Interactive** on the Games page and drag a panel by its title or body.
 
 <p align="center"><a href="docs/screenshots/en/interactive.png"><img src="docs/screenshots/en/interactive.png" alt="The score panel’s highlighted drag handle supports double-click to reset. Pass through restores click-through."></a></p>
 
@@ -62,7 +72,7 @@ Try the P1 guide under **Settings → Match reminders → Upgrades and army comp
 
 ### Screenshots from 2026.12.29.2
 
-The following 21 screenshots show the previous release. Compare the old in-game panels with the ones above. Examples use sample matches, anonymized replays or fictional player names.
+The following 21 screenshots show an earlier release. Compare the old in-game panels with the ones above. Examples use sample matches, anonymized replays or fictional player names.
 
 <details>
 <summary><strong>2026.12.29.2 · Previous in-game panels for damage, gear and alerts</strong></summary>
@@ -217,6 +227,9 @@ Choose **Modern CCA** for side-by-side stats, **Classic CCA** for three columns 
 | `Ctrl+\` | Show or hide the results overlay by default |
 | `Ctrl+Alt+X` | Show or hide the opening guide |
 | `Ctrl+Alt+C` | Switch builds while the guide is open |
+| `Ctrl+Alt+B` | Switch the opening panel between Brief and Full. The button on the panel does the same. |
+| `Ctrl+]` | Hide or restore live stats and tactics together |
+| `Ctrl+Alt+L` | Edit the layout of the four panels, then lock it again |
 | **Games → Click-through** | Switch to Interactive mode to use the panels. Clicks in transparent areas still reach the game. |
 | **Settings → Hotkeys → Show quick start** | Choose a layout and turn individual features on or off. You can also assign keys for practice steps, timers and the damage panel under Hotkeys. |
 
@@ -252,7 +265,7 @@ The contribution leaderboard uses uploaded match records. **Anonymous mode hides
 
 ## Project history
 
-The [earlier CCA series](https://github.com/cxl99999/CXLCoopAnalyzer/tree/v2026.12.26.2) grew out of FluffyMaguro’s StarCraft II Co-op Overlay (SCO). Its source and GPL-3.0 license remain in the original repository. This edition uses a separate Rust engine and ships under the [license for this edition](LICENSE.txt). When upgrading, extract the new package into its own folder. Leave the old Python runtime in the old folder.
+The earlier CCA series grew out of FluffyMaguro’s StarCraft II Co-op Overlay (SCO) and was released under GPL-3.0. It is no longer distributed. This edition uses a separate Rust engine and ships under the [license for this edition](LICENSE.txt). When upgrading, extract the new package into its own folder. Leave the old Python runtime in the old folder.
 
 ## Distribution and support
 

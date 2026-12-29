@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.3#user-content-cca-20261229-3-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29.3/CXLCoopAnalyzer_2026.12.29.3.zip) |
+| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.7#user-content-cca-20261230-7-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.7/CXLCoopAnalyzer_2026.12.30.7.zip) |
 | :---: | :---: | :---: | :---: |
 
 **免费使用，绿色免安装，不修改任何游戏内数据。**
@@ -11,7 +11,17 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 [界面实览](#user-content-screenshots) · [蓝奏云备用下载](https://wwauj.lanzouc.com/b01jtng6pg)（密码 `h6mn`） · [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## 2026.12.29.3 更新
+## 2026.12.30.7 更新
+
+开局面板上多了一个写着快捷键的「精简 / 完整」按钮。对局中直接点它，或按 **Ctrl+Alt+B**，就能在两种面板之间切换。不用进入「可交互」模式。只有按钮接收鼠标，面板其余部分仍然鼠标穿透。选择会保存。
+
+新装默认使用 **Modern CCA**，「快速上手」里的 25 项局内辅助默认开启，可以逐项关闭。赛后自动计算伤害、设备统计、对局上传和错误报告仍然默认关闭，需要自己打开。
+
+按 **Ctrl+]** 一键收起或恢复实时统计和战术面板。按 **Ctrl+Alt+L** 摆放四块面板，不用进入对局也能调。三种布局的队友卡片都会显示估算范围条和平均击杀占比条。
+
+出兵建议在针对已确认敌方编队的建议旁边保留一条通用阵容。语音报秒会扣除前导短句占用的时间。「帮助队友（治疗/护盾）」只计作用在队友单位上的效果，无法归属时留空。
+
+### 自 2026.12.29.3 起
 
 单屏默认显示双方累计伤害、收到的恢复量，以及当前指挥官的开局动作和下一步。关掉「精简伤害浮窗」或「精简开局建议」即可单独展开对应面板。
 
@@ -21,9 +31,9 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 ## 开始使用
 
-1. 从托盘退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.3#user-content-cca-20261229-3-zh)下载 **CXLCoopAnalyzer_2026.12.29.3.zip**。请在 Assets 中选择 Windows 便携包。
-2. 完整解压到新文件夹，运行 `CXLCoopAnalyzer.exe`。同目录的 `cca-backend.exe` 是分析引擎，请一并保留 `Voices` 文件夹。需要 Windows 10 或 11 x64 和 Microsoft Edge WebView2。免安装，无需 Python。
-3. 在「快速上手」中选择 Modern CCA、Classic CCA 或 Old SCO。面板和提醒随时可单独开关。「语音与试听 → 按种族播报」支持分别试听中英文，局中跟随界面语言。
+1. 从托盘退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.7#user-content-cca-20261230-7-zh)下载 **CXLCoopAnalyzer_2026.12.30.7.zip**。请在 Assets 中选择 Windows 便携包。
+2. 完整解压到新文件夹，运行 `CXLCoopAnalyzer.exe`。同目录的 `cca-backend.exe` 是分析引擎，请一并保留。语音已内置在程序里，包里不再有单独的 `Voices` 文件夹。需要 Windows 10 或 11 x64 和 Microsoft Edge WebView2。免安装，无需 Python。
+3. 「快速上手」默认选中 Modern CCA，也可以换成 Classic CCA 或 Old SCO。面板和提醒随时可单独开关。「语音与试听 → 按种族播报」支持分别试听中英文，局中跟随界面语言。
 4. 进入任务前打开 CCA，保持运行到结算。升级时只更换程序文件，本机设置与历史保存在 `%LOCALAPPDATA%\CXLCoopAnalyzer`。
 
 默认情况下，点击主窗口的 **×** 会将 CCA 最小化到系统托盘，程序继续在后台运行。单击托盘图标恢复窗口，右键选择「退出」关闭程序。升级保留原有设置。
@@ -34,7 +44,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 ## 界面实览
 
-**2026.12.29.3** · 点击图片可放大。下面用凯瑞甘的开局对照精简和展开后的浮窗。
+以下截图来自 **2026.12.29.3**，点击图片可放大。下面用凯瑞甘的开局对照精简和展开后的浮窗。2026.12.30.7 起，开局面板上还多了「精简 / 完整」按钮。
 
 ### 单屏精简
 
@@ -48,9 +58,9 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 <p align="center"><a href="docs/screenshots/zh/expanded.png"><img src="docs/screenshots/zh/expanded.png" alt="凯瑞甘开局时间和阿巴瑟战术建议，旁边显示双方近 30 秒伤害、击杀、承伤、矿气和列车倒计时。"></a></p>
 
-### 交互拖动
+### 移动面板
 
-在「对局」页把「穿透模式」切到「可交互」，拖动面板顶部的拖动条。双击可单独复位，点「设置 → 叠加层 → 重置浮窗位置」可同时复位。调好后切回「穿透模式」继续游戏。
+按 **Ctrl+Alt+L**，或在「对局」页及「设置 → 叠加层」中点「编辑布局」。拖动面板即可移动，鼠标指向面板时滚动滚轮可缩放，按住 Shift 拖动可一起移动所有面板。双击拖动条可复位单个面板。再按一次 **Ctrl+Alt+L** 锁定布局，恢复鼠标穿透。也可以在「对局」页把「穿透模式」切到「可交互」，按住面板标题或正文拖动。
 
 <p align="center"><a href="docs/screenshots/zh/interactive.png"><img src="docs/screenshots/zh/interactive.png" alt="计分面板顶部的拖动条已高亮，可双击复位或点击穿透。"></a></p>
 
@@ -62,7 +72,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 ### 2026.12.29.2 旧版截图
 
-以下 21 张截图来自上一版。旧版局内面板仅供对照，新版样式见上方四图。示例使用模拟对局、脱敏录像或虚构玩家名。
+以下 21 张截图来自更早的版本。旧版局内面板仅供对照，新版样式见上方四图。示例使用模拟对局、脱敏录像或虚构玩家名。
 
 <details>
 <summary><strong>2026.12.29.2 旧版局内浮窗 · 伤害、装备和提醒</strong></summary>
@@ -217,6 +227,9 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 | `Ctrl+\` | 默认显示或隐藏结算叠加层 |
 | `Ctrl+Alt+X` | 显示或隐藏开局面板 |
 | `Ctrl+Alt+C` | 面板打开时切换路线 |
+| `Ctrl+Alt+B` | 在精简和完整开局面板之间切换，和点面板上的按钮效果相同 |
+| `Ctrl+]` | 一键收起或恢复实时统计和战术面板 |
+| `Ctrl+Alt+L` | 编辑四块面板的布局，再按一次锁定 |
 | **对局 → 穿透模式** | 切换到「可交互」后可点击和滚动面板，透明区域仍可操作游戏。 |
 | **设置 → 热键 → 查看快速上手** | 重新选布局、逐项开关功能。在热键页还可设置跟练步骤、提醒校时和伤害窗快捷键。 |
 
@@ -252,7 +265,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 ## 版本沿革
 
-[旧版 CCA](https://github.com/cxl99999/CXLCoopAnalyzer/tree/v2026.12.26.2) 源自 FluffyMaguro 的 StarCraft II Co-op Overlay（SCO）。旧版源码与 GPL-3.0 许可保留在原仓库。新版使用独立的 Rust 分析引擎，适用[本版许可](LICENSE.txt)。升级请完整解压到新目录，旧版的 Python 运行目录无需复制过来。
+旧版 CCA 源自 FluffyMaguro 的 StarCraft II Co-op Overlay（SCO），采用 GPL-3.0 许可，现已停止分发。新版使用独立的 Rust 分析引擎，适用[本版许可](LICENSE.txt)。升级请完整解压到新目录，旧版的 Python 运行目录无需复制过来。
 
 ## 分发与反馈
 
