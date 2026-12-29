@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-en) | [Download for Windows x64](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29.2/CXLCoopAnalyzer_2026.12.29.2.zip) |
+| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.3#user-content-cca-20261229-3-en) | [Download for Windows x64](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29.3/CXLCoopAnalyzer_2026.12.29.3.zip) |
 | :---: | :---: | :---: | :---: |
 
 **Free to use. Portable. No changes to in-game data.**
@@ -11,26 +11,69 @@ The Windows package includes English and Simplified Chinese text and voice alert
 
 [Screenshots](#user-content-screenshots) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
+## What’s new in 2026.12.29.3
+
+On one screen, the compact panels show both players’ damage and recovery totals plus your commander’s current and next opening steps. Turn off **Compact damage panel** or **Compact opening panel** to expand either one.
+
+CCA prefers a second screen and remembers where you drag each panel in **Interactive** mode. Choose a display under **Settings → Overlay → Monitor**. If you unplug it, CCA switches to an available screen.
+
+Browse 72 army guides for all 18 commanders. A gold banner highlights upgrade suggestions. Offline voice alerts announce the time left until key mission events and follow SC2’s saved master volume by default.
+
 ## Start playing
 
-1. Close any earlier copy. Download **CXLCoopAnalyzer_2026.12.29.2.zip** from [this release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2). The automatic source archives contain documentation only.
+1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.29.3.zip** from [this release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.3). Choose the Windows ZIP under Assets.
 2. Extract the entire ZIP to a new folder. Run `CXLCoopAnalyzer.exe`. Keep the companion engine `cca-backend.exe` and the `Voices` folder beside it. Windows 10 or 11 x64 and Microsoft Edge WebView2 are required. No installer or Python is needed.
 3. In **Quick start**, choose Modern CCA, Classic CCA or Old SCO. You can turn off individual panels and reminders at any time. **Voice & preview → Race voices** lets you preview both languages. In a match the voice follows the interface language.
 4. Start CCA before a mission and leave it open through the results screen. Local settings and history stay in `%LOCALAPPDATA%\CXLCoopAnalyzer` when you replace the program files.
 
-This build is unsigned. If Windows reports an unknown publisher, verify the ZIP against the SHA-256 on the release page. The in-app update checker still tracks the original repository. For the latest builds in this series, use [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest).
+By default, **×** hides the main window and CCA keeps running. Click the tray icon to bring it back, or right-click and choose **Quit**. Upgrading keeps your saved settings.
+
+If Windows reports an unknown publisher, compare the ZIP’s SHA-256 with the value on the release page. Version 2026.12.29.3 checks [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest) for updates.
 
 <a id="screenshots"></a>
 
 ## CCA in action
 
-Select an image to view it at full size. The damage panel uses readings from Oblivion Express at 25:30. The alerts are examples from separate scenarios.
+**2026.12.29.3** · Select any image to enlarge it. Compare the compact and expanded panels using Kerrigan’s opening.
+
+### Compact view
+
+Two opening steps and both players’ damage and recovery totals sit at the edge of the screen. This example has army tips off and a 45-second train warning.
+
+<p align="center"><a href="docs/screenshots/en/compact.png"><img src="docs/screenshots/en/compact.png" alt="Kerrigan’s current and next build steps, both commanders’ damage and recovery totals, and a countdown to the next train."></a></p>
+
+### Expanded view
+
+Expand one panel or both, even on a single display. The score panel can show recent damage, damage taken, kills, resources and estimated losses. Alerts stay brief. Individual abilities such as Tychus’s grenade appear only in detailed stats and match review.
+
+<p align="center"><a href="docs/screenshots/en/expanded.png"><img src="docs/screenshots/en/expanded.png" alt="Kerrigan’s build timings and Abathur’s advice alongside recent damage, kills, damage taken, resources and the next train."></a></p>
+
+### Interactive mode
+
+On the Games page, switch from **Click-through** to **Interactive**. Drag a panel by its top bar. Double-click the bar to reset that panel or choose **Settings → Overlay → Reset panel positions** to reset both. Turn **Click-through** back on to play.
+
+<p align="center"><a href="docs/screenshots/en/interactive.png"><img src="docs/screenshots/en/interactive.png" alt="The score panel’s highlighted drag handle supports double-click to reset. Pass through restores click-through."></a></p>
+
+### Han & Horner P1 · Chaotic Power Couple
+
+Try the P1 guide under **Settings → Match reminders → Upgrades and army composition**. Use Mag Mines to cover the approach, then push with Reapers and Hellions. Previewing another commander leaves your match settings unchanged.
+
+<p align="center"><a href="docs/screenshots/en/army.png"><img src="docs/screenshots/en/army.png" alt="Han and Horner P1 army guide with Reapers, Hellions, anti-air options and prestige advice" width="680"></a></p>
+
+### Screenshots from 2026.12.29.2
+
+The following 21 screenshots show the previous release. Compare the old in-game panels with the ones above. Examples use sample matches, anonymized replays or fictional player names.
+
+<details>
+<summary><strong>2026.12.29.2 · Previous in-game panels for damage, gear and alerts</strong></summary>
+
+The damage sample is from Oblivion Express at 25:30. The alerts illustrate separate scenarios.
 
 | **Live damage** | **Gear and mission alerts** |
 | :---: | :---: |
 | <a href="docs/screenshots/en/live.png"><img src="docs/screenshots/en/live.png" alt="Damage dealt, taken and recovery received by Tychus and Karax at 25:30 on Oblivion Express"></a> | <a href="docs/screenshots/en/gear.png"><img src="docs/screenshots/en/gear.png" alt="Sirius and Sam gear recommendations alongside armor research progress"></a><br><a href="docs/screenshots/en/alerts.png"><img src="docs/screenshots/en/alerts.png" alt="An attack warning with darkness mutators, plus the upper-track train timer"></a> |
 
-Expand a section below. These screenshots show the app with example matches, anonymized recordings and fictional player names.
+</details>
 
 <details>
 <summary><strong>Three results layouts · the same sample match</strong></summary>
@@ -42,7 +85,7 @@ Expand a section below. These screenshots show the app with example matches, ano
 </details>
 
 <details>
-<summary><strong>Build orders and commander upgrades</strong></summary>
+<summary><strong>2026.12.29.2 · Previous opening panel and commander upgrades</strong></summary>
 
 **Kerrigan’s opening with Abathur as her advisor. Build steps and the army plan come from a masked replay example.**
 
@@ -135,7 +178,7 @@ Expand a section below. These screenshots show the app with example matches, ano
 
 | What you want to do | How CCA helps |
 | --- | --- |
-| Compare both players | Cumulative damage, damage in the last 30 seconds, damage taken, kills and recovery received. Turn on resource totals and estimated trade values separately. If you play both accounts on one PC, you can pick your slot. |
+| Compare both players | The compact panel shows total damage and recovery received. Expand it to check damage over the last 30 seconds, damage taken and kills. Resource totals and estimated trade values are optional. If you play both accounts on one PC, you can pick your slot. |
 | Practice an opening | Follow the clock or step back, advance and restart at your own pace. Browse **46 builds for all 18 commanders**. Compare typical timings with 76 replay examples from the Aida Cup community. Check the army at 5 and 8 minutes. Player names are masked. The examples cover 52 commander and prestige combinations. The rest use general guidance. |
 | Plan your upgrades | Check weapon and armor research, commander tech and prestige tips for all **72 combinations** from P0 to P3. When CCA recognizes your Outlaws, it recommends gear based on your squad, purchases and the enemy army. Tychus P2 skips ultimate gear. |
 | Prepare for the next objective | Track mission events across 15 maps. On Oblivion Express, check which track to cover. On Dead of Night, see when to pull back. Timers adjust to mission progress where possible. **Automatic attack wave warnings only appear with Darkness or Afraid of the Dark.** |
@@ -147,6 +190,14 @@ Expand a section below. These screenshots show the app with example matches, ano
 - **Recovery goes to the recipient.** If Swann repairs Karax’s Carrier, the Carrier’s owner gets the recovery. CCA can show healing provided to an ally when it can identify a single source, such as a Science Vessel. A Defensive Matrix record alone can’t tell you how much damage it absorbed.
 - **Production time adds up across queues.** Review the extra work done during Chrono Boost, Chrono Field and Chrono Wave, including supported Nova and Han & Horner charge pools. Ten queues can each save a minute at the same time.
 - **Replay damage analysis is optional.** It launches your installed copy of SC2 in the background to measure damage to key targets from both players’ perspectives. Allow several minutes and about 2–5 GB of RAM. Checking local post-game summaries for ability stats is a separate option that doesn’t launch SC2.
+
+### Mission reminders and voice volume
+
+- **72 army guides.** All 18 commanders have English and Simplified Chinese advice for P0–P3. Check the core army, transitions, anti-air, ground combat and prestige tips. The independent **In-game army tips** switch keeps a compact core army reminder visible after the opening.
+- **Upgrade cues.** When an upgrade alert plays, a gold banner briefly shows what to research. A timed reminder alone doesn’t mean you missed an upgrade.
+- **Mission timers on 15 maps.** Track trains, shuttle launches, Void Thrashers, day and night, lava, uploads and harvesting bots. CCA uses live timers where available and estimates other events. Some depend on player actions or lack enough data for a reliable countdown.
+- **Spoken countdowns.** When an alert plays with 1–60 game seconds left, CCA can announce the remaining time until a departure, spawn or mission event. Travel time varies. Key timers, including bonus trains and double departures, stay visible when muted. Automatic enemy attack warnings still require **Darkness** or **Afraid of the Dark**.
+- **Voice volume.** In **Settings → Match reminders → Voice & preview**, **Follow SC2 master volume** is on by default. CCA multiplies the saved master volume by your **Voice ratio**. Changes apply once SC2 saves them. If the setting is unavailable, CCA uses the last known value or, on first use, your manual level. Turn the option off for manual control. CCA reads the saved setting without changing game volume or recording audio.
 
 ## Replays, allies and weekly mutations
 
@@ -175,9 +226,9 @@ Choose **Modern CCA** for side-by-side stats, **Classic CCA** for three columns 
 | Protoss | Zeratul | Karax |
 | Zerg | Abathur | Abathur |
 
-The 42 local clips cover seven kinds of reminders in two languages. Preview each race, adjust the volume, mute categories or use a system voice or your own voice pack. A fresh install enables live stats, openings and reminders. Saving up to 12 timelines locally, detailed contribution reports, SCV repair checks, summary lookup and automatic replay damage analysis are opt-in.
+The original 42 recordings remain available. Six offline voice banks for three races in two languages use 606 AI-generated audio fragments to assemble countdowns locally. Preview each race, adjust the volume, mute categories or use a system voice or your own voice pack. A fresh install enables live stats, openings and reminders. Saving up to 12 timelines locally, detailed contribution reports, SCV repair checks, summary lookup and automatic replay damage analysis are opt-in.
 
-[See everything added since the last video](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-en) · [Watch the earlier walkthrough in Mandarin](https://www.bilibili.com/video/BV1z9SwzmExh/)
+[Review the features added through 2026.12.29.2](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-en) · [Watch the earlier walkthrough in Mandarin](https://www.bilibili.com/video/BV1z9SwzmExh/)
 
 ## How it works
 
@@ -207,4 +258,4 @@ The [earlier CCA series](https://github.com/cxl99999/CXLCoopAnalyzer/tree/v2026.
 
 Use **Feedback** in the app for reports. You can paste or attach up to three screenshots. Include the mission, commanders and game time if a number looks wrong.
 
-This repository hosts the Windows builds and documentation. CCA is free to use under a proprietary license. See [License](LICENSE.txt) and [Third-party notices](THIRD_PARTY_NOTICES.md). Voice playback is local. Of the 42 alerts, 36 are AI-generated and six use original or processed game recordings. Please respect the rights of the original creators. StarCraft II and its names and artwork belong to Blizzard Entertainment. CCA is independent and has no Blizzard endorsement.
+This repository hosts the Windows builds and documentation. CCA is free to use under a proprietary license. See [License](LICENSE.txt) and [Third-party notices](THIRD_PARTY_NOTICES.md). Voice playback is local. Of the original 42 alerts, 36 are AI-generated and six use original or processed game recordings. The countdown fragments are AI-generated. Please respect the rights of the original creators. StarCraft II and its names and artwork belong to Blizzard Entertainment. CCA is independent and has no Blizzard endorsement.

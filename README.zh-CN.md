@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29.2/CXLCoopAnalyzer_2026.12.29.2.zip) |
+| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.3#user-content-cca-20261229-3-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.29.3/CXLCoopAnalyzer_2026.12.29.3.zip) |
 | :---: | :---: | :---: | :---: |
 
 **免费使用，绿色免安装，不修改任何游戏内数据。**
@@ -9,28 +9,71 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 同一份 Windows 便携包提供中英文界面和语音。首次启动可选择语言，之后可在主窗口左下角随时切换。
 
-[界面实览](#user-content-screenshots) · [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
+[界面实览](#user-content-screenshots) · [蓝奏云备用下载](https://wwauj.lanzouc.com/b01jtng6pg)（密码 `h6mn`） · [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
+
+## 2026.12.29.3 更新
+
+单屏默认显示双方累计伤害、收到的恢复量，以及当前指挥官的开局动作和下一步。关掉「精简伤害浮窗」或「精简开局建议」即可单独展开对应面板。
+
+扩展桌面下，CCA 优先选择游戏所在屏以外的显示器，也可在「设置 → 叠加层 → 显示器」指定屏幕。拔掉后自动切回可用屏幕。在「可交互」模式下可拖动两个浮窗，位置会分别保存。
+
+18 位指挥官共有 72 套出兵思路。升级播报配有金色提示条，重要任务支持离线报秒，语音默认跟随 SC2 已保存的主音量。
 
 ## 开始使用
 
-1. 退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-zh)下载 **CXLCoopAnalyzer_2026.12.29.2.zip**。GitHub 自动生成的源码包只有文档。
+1. 从托盘退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.3#user-content-cca-20261229-3-zh)下载 **CXLCoopAnalyzer_2026.12.29.3.zip**。请在 Assets 中选择 Windows 便携包。
 2. 完整解压到新文件夹，运行 `CXLCoopAnalyzer.exe`。同目录的 `cca-backend.exe` 是分析引擎，请一并保留 `Voices` 文件夹。需要 Windows 10 或 11 x64 和 Microsoft Edge WebView2。免安装，无需 Python。
 3. 在「快速上手」中选择 Modern CCA、Classic CCA 或 Old SCO。面板和提醒随时可单独开关。「语音与试听 → 按种族播报」支持分别试听中英文，局中跟随界面语言。
 4. 进入任务前打开 CCA，保持运行到结算。升级时只更换程序文件，本机设置与历史保存在 `%LOCALAPPDATA%\CXLCoopAnalyzer`。
 
-本版未做代码签名。如果 Windows 提示未知发布者，请先核对发布页列出的 SHA-256。内置更新检查仍指向原仓库。这个系列的最新版本请从[本仓库发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest)下载。
+默认情况下，点击主窗口的 **×** 会将 CCA 最小化到系统托盘，程序继续在后台运行。单击托盘图标恢复窗口，右键选择「退出」关闭程序。升级保留原有设置。
+
+若 Windows 提示未知发布者，请核对发布页列出的 ZIP 文件 SHA-256。从 2026.12.29.3 起，内置更新检查指向[本仓库发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest)。
 
 <a id="screenshots"></a>
 
 ## 界面实览
 
-点击图片可放大。伤害浮窗使用湮灭快车 25:30 的实测读数，装备和攻势提醒分别演示不同场景。
+**2026.12.29.3** · 点击图片可放大。下面用凯瑞甘的开局对照精简和展开后的浮窗。
+
+### 单屏精简
+
+两步开局和双方累计伤害、收到的恢复常驻在屏幕边缘。这张示例关闭了出兵建议，把列车预警提前量设为 45 秒。
+
+<p align="center"><a href="docs/screenshots/zh/compact.png"><img src="docs/screenshots/zh/compact.png" alt="左侧列出凯瑞甘当前和下一步开局操作，右侧显示双方累计伤害、收到的恢复和列车倒计时。"></a></p>
+
+### 展开详情
+
+单屏也能分别展开两个面板。展开计分可看近 30 秒伤害、承伤和击杀，按需显示矿气和战损估算。文字提醒保持简短，泰凯斯手雷等技能计分只在明细和复盘中显示。
+
+<p align="center"><a href="docs/screenshots/zh/expanded.png"><img src="docs/screenshots/zh/expanded.png" alt="凯瑞甘开局时间和阿巴瑟战术建议，旁边显示双方近 30 秒伤害、击杀、承伤、矿气和列车倒计时。"></a></p>
+
+### 交互拖动
+
+在「对局」页把「穿透模式」切到「可交互」，拖动面板顶部的拖动条。双击可单独复位，点「设置 → 叠加层 → 重置浮窗位置」可同时复位。调好后切回「穿透模式」继续游戏。
+
+<p align="center"><a href="docs/screenshots/zh/interactive.png"><img src="docs/screenshots/zh/interactive.png" alt="计分面板顶部的拖动条已高亮，可双击复位或点击穿透。"></a></p>
+
+### 霍纳与汉 P1 · 混沌模范夫妻
+
+在「设置 → 局内定时提醒 → 指挥官升级与出兵思路」选择霍纳与汉 P1。先用磁力雷拦路，再用收割者配合恶火压进。切换预览不会改变本局设置。
+
+<p align="center"><a href="docs/screenshots/zh/army.png"><img src="docs/screenshots/zh/army.png" alt="霍纳与汉 P1 出兵思路，展示收割者与恶火的搭配、对空选择及威望注意事项" width="680"></a></p>
+
+### 2026.12.29.2 旧版截图
+
+以下 21 张截图来自上一版。旧版局内面板仅供对照，新版样式见上方四图。示例使用模拟对局、脱敏录像或虚构玩家名。
+
+<details>
+<summary><strong>2026.12.29.2 旧版局内浮窗 · 伤害、装备和提醒</strong></summary>
+
+伤害浮窗展示湮灭快车 25:30 的读数。装备和攻势提醒分别演示不同场景。
 
 | **双人实时伤害** | **装备建议与任务提醒** |
 | :---: | :---: |
 | <a href="docs/screenshots/zh/live.png"><img src="docs/screenshots/zh/live.png" alt="湮灭快车 25:30，泰凯斯和凯拉克斯的累计伤害、承伤与收到恢复"></a> | <a href="docs/screenshots/zh/gear.png"><img src="docs/screenshots/zh/gear.png" alt="天狼星和萨姆的装备建议及护甲研究进度"></a><br><a href="docs/screenshots/zh/alerts.png"><img src="docs/screenshots/zh/alerts.png" alt="黑暗因子下的攻势预警与上路列车计时"></a> |
 
-展开下方各组对照查看。截图来自本版界面，演示使用示例对局、脱敏录像或虚构玩家名。
+</details>
 
 <details>
 <summary><strong>三套结算布局 · 同一场模拟对局</strong></summary>
@@ -42,7 +85,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 </details>
 
 <details>
-<summary><strong>开局跟练与指挥官升级</strong></summary>
+<summary><strong>2026.12.29.2 旧版开局面板与指挥官升级</strong></summary>
 
 **凯瑞甘开局，阿巴瑟担任顾问。查看挨打杯群打码实局的建营与出兵顺序。**
 
@@ -135,7 +178,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 | 想做什么 | CCA 提供的帮助 |
 | --- | --- |
-| 对照双方表现 | 并排查看累计伤害、近 30 秒伤害、承伤、击杀和收到的恢复。矿气存量与战损交换估算可单独开启。两个账号都在本机时，可手选本人槽位。 |
+| 对照双方表现 | 精简浮窗并排显示累计伤害和收到的恢复，展开可看近 30 秒伤害、承伤和击杀。矿气存量与战损交换估算可单独开启。两个账号都在本机时，可手选本人槽位。 |
 | 跟练开局 | **18 位指挥官、46 条路线**。跟随游戏时间，也能手动前进、后退和重练。对照多局中位时间和挨打杯群的 76 个实局示例（玩家名已打码），查看建营、出兵及 5 分钟和 8 分钟阵容。实局覆盖 52 种指挥官与威望组合，缺少样本时给通用建议。 |
 | 规划科技和装备 | P0 至 P3 共 **72 种组合**都有基础攻防、专属科技和威望建议。识别到泰凯斯的亡命之徒后，根据已招募队员、已购装备和敌军编队推荐下一件装备。P2 跳过终极装备。 |
 | 准备下个任务目标 | 15 张常规地图支持任务与波次计时。湮灭快车看轨道，亡者之夜看昼夜。能读到任务进度时会动态校准。**仅在「暗无天日」或「惧怕黑暗」时自动预警敌军红点。** |
@@ -147,6 +190,14 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 - **收到恢复记在受益方。** 斯旺修理凯拉克斯的航母时，凯拉克斯一侧的恢复会增加。若能确认唯一来源，可另列科学球等给队友的治疗。仅凭防御矩阵的记录，还不能确定实际吸收了多少伤害。
 - **生产加速收益按队列累计。** 分别核对时空提速、提速力场、时间波带来的进度，支持诺娃及霍纳与汉的部分充能。十条队列可以在同一分钟里各多推进一分钟。
 - **录像测伤按需开启。** 程序会在后台另启本机 SC2，分别从双方视角测量对关键目标的伤害，通常需要数分钟、约 2–5 GB 内存。也可单独核对本机战后摘要中的技能计分，这项查询无需启动游戏。
+
+### 任务提醒和播报音量
+
+- **72 套出兵思路。** 18 位指挥官从 P0 到 P3 都有中英文建议，包括主力、转型、对空、对地和威望注意事项。单独开启「局内出兵建议」，开局结束后仍显示简短的主力提示。
+- **升级提示。** 播报升级时，金色短条会显示具体建议。按时间触发的提醒不代表你漏了升级。
+- **15 张地图的任务日程。** 可查看列车、穿梭机、虚空撕裂者、昼夜、熔岩、上传和采集机器人等关键事件。能读取本局计时时按进度校准，部分时点依靠估算。需要玩家触发或信息不足的事件，可能无法提前倒计时。
+- **语音报秒。** 提醒触发时若剩余 1–60 个游戏秒，可播报距发车、出兵或任务节点还有多久。实际抵达时间取决于路线。普通局静音后仍可看奖励列车、双列车等重要倒计时。仅「暗无天日」或「惧怕黑暗」会触发自动红点预警。
+- **播报音量。**「设置 → 局内定时提醒 → 语音与试听」默认开启「跟随 SC2 主音量」。实际音量为 SC2 已保存的主音量乘以 CCA 的「播报比例」，游戏保存设置后生效。暂时读不到时沿用上次读数，首次没有读数则用手动值。关闭跟随后可手动调节。CCA 只读取声音设置，不改游戏音量，也不录音。
 
 ## 录像、队友与每周突变
 
@@ -175,9 +226,9 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 | 神族 | 泽拉图 | 凯拉克斯 |
 | 虫族 | 阿巴瑟 | 阿巴瑟 |
 
-42 条本地语音覆盖七类中英文提醒。可按种族试听、调音量、分类静音，也能改用系统语音或自备语音包。新安装默认打开常用局中统计、开局和提醒。最多 12 局的本机曲线历史、贡献明细、SCV 维修核对、战后摘要核对和自动录像测伤按需开启。
+保留原有 42 条录音，新增三族中英文共 6 个离线报秒音库。CCA 在本机用 606 段 AI 合成的语音片段拼出报秒提示。可按种族试听、调音量、分类静音，也能改用系统语音或自备语音包。新安装默认打开常用局中统计、开局和提醒。最多 12 局的本机曲线历史、贡献明细、SCV 维修核对、战后摘要核对和自动录像测伤按需开启。
 
-[查看上期视频以来的全部更新](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-zh) · [回看上期 B 站实测视频](https://www.bilibili.com/video/BV1z9SwzmExh/)
+[查看截至 2026.12.29.2 的功能更新](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.29.2#user-content-cca-20261229-2-zh) · [回看上期 B 站实测视频](https://www.bilibili.com/video/BV1z9SwzmExh/)
 
 ## 运行原理
 
@@ -207,4 +258,4 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 请通过程序内「反馈」报告问题，可粘贴或附加最多三张截图。涉及数字时，附上地图、双方指挥官和游戏时间，便于核对。
 
-本仓库提供可免费下载的 Windows 程序和文档。CCA 采用专有许可。请参阅[许可](LICENSE.txt)和[第三方声明](THIRD_PARTY_NOTICES.md)。语音均在本机播放，42 条提醒中 36 条由 AI 合成，6 条使用游戏原声或处理版。第三方素材权利归原权利人所有。《星际争霸 II》及相关名称、美术资源归暴雪娱乐所有。CCA 独立开发，未获暴雪官方背书。
+本仓库提供可免费下载的 Windows 程序和文档。CCA 采用专有许可。请参阅[许可](LICENSE.txt)和[第三方声明](THIRD_PARTY_NOTICES.md)。语音均在本机播放，原有 42 条提醒中，36 条由 AI 合成，6 条使用游戏原声或处理版。新增报秒片段均由 AI 合成。第三方素材权利归原权利人所有。《星际争霸 II》及相关名称、美术资源归暴雪娱乐所有。CCA 独立开发，未获暴雪官方背书。
