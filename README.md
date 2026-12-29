@@ -9,7 +9,7 @@ CXL Coop Analyzer (CCA) helps you review StarCraft II Co-op replays and compare 
 
 The Windows package includes English and Simplified Chinese text and voice alerts. Choose **English** at startup or click **EN** in the lower left to switch languages.
 
-[Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
+[Screenshots](#user-content-screenshots) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
 ## Start playing
 
@@ -19,6 +19,117 @@ The Windows package includes English and Simplified Chinese text and voice alert
 4. Start CCA before a mission and leave it open through the results screen. Local settings and history stay in `%LOCALAPPDATA%\CXLCoopAnalyzer` when you replace the program files.
 
 This build is unsigned. If Windows reports an unknown publisher, verify the ZIP against the SHA-256 on the release page. The in-app update checker still tracks the original repository. For the latest builds in this series, use [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest).
+
+<a id="screenshots"></a>
+
+## CCA in action
+
+Select an image to view it at full size. The damage panel uses readings from Oblivion Express at 25:30. The alerts are examples from separate scenarios.
+
+| **Live damage** | **Gear and mission alerts** |
+| :---: | :---: |
+| <a href="docs/screenshots/en/live.png"><img src="docs/screenshots/en/live.png" alt="Damage dealt, taken and recovery received by Tychus and Karax at 25:30 on Oblivion Express"></a> | <a href="docs/screenshots/en/gear.png"><img src="docs/screenshots/en/gear.png" alt="Sirius and Sam gear recommendations alongside armor research progress"></a><br><a href="docs/screenshots/en/alerts.png"><img src="docs/screenshots/en/alerts.png" alt="An attack warning with darkness mutators, plus the upper-track train timer"></a> |
+
+Expand a section below. These screenshots show the app with example matches, anonymized recordings and fictional player names.
+
+<details>
+<summary><strong>Three results layouts · the same sample match</strong></summary>
+
+| **Modern CCA** | **Classic CCA** | **Old SCO** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/en/modern.png"><img src="docs/screenshots/en/modern.png" alt="Modern CCA · side-by-side results and the last live sample"></a> | <a href="docs/screenshots/en/classic.png"><img src="docs/screenshots/en/classic.png" alt="Classic CCA · three columns for a compact comparison"></a> | <a href="docs/screenshots/en/sco.png"><img src="docs/screenshots/en/sco.png" alt="Old SCO · kill share above the unit lists"></a> |
+
+</details>
+
+<details>
+<summary><strong>Build orders and commander upgrades</strong></summary>
+
+**Kerrigan’s opening with Abathur as her advisor. Build steps and the army plan come from a masked replay example.**
+
+<p align="center"><a href="docs/screenshots/en/opening.png"><img src="docs/screenshots/en/opening.png" alt="Kerrigan’s opening with Abathur as her advisor. Build steps and the army plan come from a masked replay example." width="370"></a></p>
+
+**Tychus P2 · weapon, armor and prestige checkpoints**
+
+<p align="center"><a href="docs/screenshots/en/upgrade.png"><img src="docs/screenshots/en/upgrade.png" alt="Tychus P2 · weapon, armor and prestige checkpoints" width="680"></a></p>
+
+</details>
+
+<details>
+<summary><strong>Enemy compositions and mutator tracking</strong></summary>
+
+**Match intel · narrow down enemy compositions and weekly challenges**
+
+<p align="center"><a href="docs/screenshots/en/intel.png"><img src="docs/screenshots/en/intel.png" alt="Match intel · narrow down enemy compositions and weekly challenges"></a></p>
+
+**Active mutators · check the next event or correct a timer for this match**
+
+<p align="center"><a href="docs/screenshots/en/mutations.png"><img src="docs/screenshots/en/mutations.png" alt="Active mutators · check the next event or correct a timer for this match" width="680"></a></p>
+
+</details>
+
+<details>
+<summary><strong>Damage, healing and SCV repair checks</strong></summary>
+
+**The Games page breaks damage down by life and shields and shows resource totals**
+
+<p align="center"><a href="docs/screenshots/en/damage.png"><img src="docs/screenshots/en/damage.png" alt="The Games page breaks damage down by life and shields and shows resource totals"></a></p>
+
+**Match contributions · separate recovery received from healing provided to an ally**
+
+<p align="center"><a href="docs/screenshots/en/effects.png"><img src="docs/screenshots/en/effects.png" alt="Match contributions · separate recovery received from healing provided to an ally"></a></p>
+
+**SCV repair rate check · a rate match alone cannot identify who made the repair**
+
+<p align="center"><a href="docs/screenshots/en/repair.png"><img src="docs/screenshots/en/repair.png" alt="SCV repair rate check · a rate match alone cannot identify who made the repair"></a></p>
+
+</details>
+
+<details>
+<summary><strong>Match timeline, resource targets and production time saved</strong></summary>
+
+**Match timeline · compare each player’s best 60 seconds with the team’s best minute**
+
+<p align="center"><a href="docs/screenshots/en/timeline.png"><img src="docs/screenshots/en/timeline.png" alt="Match timeline · compare each player’s best 60 seconds with the team’s best minute"></a></p>
+
+**Resource targets · estimate when you’ll have enough minerals and gas**
+
+<p align="center"><a href="docs/screenshots/en/reserve.png"><img src="docs/screenshots/en/reserve.png" alt="Resource targets · estimate when you’ll have enough minerals and gas"></a></p>
+
+**Nova and Karax · estimated extra production from Chrono Boost, Chrono Field and Chrono Wave across parallel queues**
+
+<p align="center"><a href="docs/screenshots/en/production.png"><img src="docs/screenshots/en/production.png" alt="Nova and Karax · estimated extra production from Chrono Boost, Chrono Field and Chrono Wave across parallel queues" width="611"></a></p>
+
+</details>
+
+<details>
+<summary><strong>Voice alerts and quick start</strong></summary>
+
+**Voice preview · Zeratul uses the Protoss announcer, Karax**
+
+<p align="center"><a href="docs/screenshots/en/voice.png"><img src="docs/screenshots/en/voice.png" alt="Voice preview · Zeratul uses the Protoss announcer, Karax" width="680"></a></p>
+
+**Quick start · choose a layout, stats and reminders**
+
+<p align="center"><a href="docs/screenshots/en/guide.png"><img src="docs/screenshots/en/guide.png" alt="Quick start · choose a layout, stats and reminders" width="536"></a></p>
+
+</details>
+
+<details>
+<summary><strong>Replay library, player history and statistics</strong></summary>
+
+**Replay library · select a mission to review both commanders**
+
+<p align="center"><a href="docs/screenshots/en/games-full.png"><img src="docs/screenshots/en/games-full.png" alt="Replay library · select a mission to review both commanders"></a></p>
+
+**Players · review previous allies and exclude matches under four minutes**
+
+<p align="center"><a href="docs/screenshots/en/players.png"><img src="docs/screenshots/en/players.png" alt="Players · review previous allies and exclude matches under four minutes"></a></p>
+
+**Statistics · compare results by mission and filter by region or difficulty**
+
+<p align="center"><a href="docs/screenshots/en/stats.png"><img src="docs/screenshots/en/stats.png" alt="Statistics · compare results by mission and filter by region or difficulty"></a></p>
+
+</details>
 
 ## During a mission
 

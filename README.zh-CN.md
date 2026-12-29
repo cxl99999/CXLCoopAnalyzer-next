@@ -9,7 +9,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 同一份 Windows 便携包提供中英文界面和语音。首次启动可选择语言，之后可在主窗口左下角随时切换。
 
-[主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
+[界面实览](#user-content-screenshots) · [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
 ## 开始使用
 
@@ -19,6 +19,117 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 4. 进入任务前打开 CCA，保持运行到结算。升级时只更换程序文件，本机设置与历史保存在 `%LOCALAPPDATA%\CXLCoopAnalyzer`。
 
 本版未做代码签名。如果 Windows 提示未知发布者，请先核对发布页列出的 SHA-256。内置更新检查仍指向原仓库。这个系列的最新版本请从[本仓库发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest)下载。
+
+<a id="screenshots"></a>
+
+## 界面实览
+
+点击图片可放大。伤害浮窗使用湮灭快车 25:30 的实测读数，装备和攻势提醒分别演示不同场景。
+
+| **双人实时伤害** | **装备建议与任务提醒** |
+| :---: | :---: |
+| <a href="docs/screenshots/zh/live.png"><img src="docs/screenshots/zh/live.png" alt="湮灭快车 25:30，泰凯斯和凯拉克斯的累计伤害、承伤与收到恢复"></a> | <a href="docs/screenshots/zh/gear.png"><img src="docs/screenshots/zh/gear.png" alt="天狼星和萨姆的装备建议及护甲研究进度"></a><br><a href="docs/screenshots/zh/alerts.png"><img src="docs/screenshots/zh/alerts.png" alt="黑暗因子下的攻势预警与上路列车计时"></a> |
+
+展开下方各组对照查看。截图来自本版界面，演示使用示例对局、脱敏录像或虚构玩家名。
+
+<details>
+<summary><strong>三套结算布局 · 同一场模拟对局</strong></summary>
+
+| **Modern CCA** | **Classic CCA** | **Old SCO** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/zh/modern.png"><img src="docs/screenshots/zh/modern.png" alt="Modern CCA · 双方数据分区对照，附最后一次有效采样"></a> | <a href="docs/screenshots/zh/classic.png"><img src="docs/screenshots/zh/classic.png" alt="Classic CCA · 经典三栏对照"></a> | <a href="docs/screenshots/zh/sco.png"><img src="docs/screenshots/zh/sco.png" alt="Old SCO · 顶部击杀占比条，纵排单位列表"></a> |
+
+</details>
+
+<details>
+<summary><strong>开局跟练与指挥官升级</strong></summary>
+
+**凯瑞甘开局，阿巴瑟担任顾问。查看挨打杯群打码实局的建营与出兵顺序。**
+
+<p align="center"><a href="docs/screenshots/zh/opening.png"><img src="docs/screenshots/zh/opening.png" alt="凯瑞甘开局，阿巴瑟担任顾问。查看挨打杯群打码实局的建营与出兵顺序。" width="370"></a></p>
+
+**泰凯斯 P2 · 基础攻防、专属科技和威望建议**
+
+<p align="center"><a href="docs/screenshots/zh/upgrade.png"><img src="docs/screenshots/zh/upgrade.png" alt="泰凯斯 P2 · 基础攻防、专属科技和威望建议" width="680"></a></p>
+
+</details>
+
+<details>
+<summary><strong>敌军编队与突变跟踪</strong></summary>
+
+**对局情报 · 按已见兵种和因子筛选编队与周常**
+
+<p align="center"><a href="docs/screenshots/zh/intel.png"><img src="docs/screenshots/zh/intel.png" alt="对局情报 · 按已见兵种和因子筛选编队与周常"></a></p>
+
+**突变跟踪 · 核对本局已识别因子和下个事件，逐项校时**
+
+<p align="center"><a href="docs/screenshots/zh/mutations.png"><img src="docs/screenshots/zh/mutations.png" alt="突变跟踪 · 核对本局已识别因子和下个事件，逐项校时" width="680"></a></p>
+
+</details>
+
+<details>
+<summary><strong>伤害、队友治疗与 SCV 维修核对</strong></summary>
+
+**对局页分列生命伤害、护盾伤害、恢复和资源存量**
+
+<p align="center"><a href="docs/screenshots/zh/damage.png"><img src="docs/screenshots/zh/damage.png" alt="对局页分列生命伤害、护盾伤害、恢复和资源存量"></a></p>
+
+**单局贡献明细 · 区分收到的恢复和给队友的治疗**
+
+<p align="center"><a href="docs/screenshots/zh/effects.png"><img src="docs/screenshots/zh/effects.png" alt="单局贡献明细 · 区分收到的恢复和给队友的治疗"></a></p>
+
+**SCV 维修速率核对 · 仅凭速率吻合不能判定维修来源**
+
+<p align="center"><a href="docs/screenshots/zh/repair.png"><img src="docs/screenshots/zh/repair.png" alt="SCV 维修速率核对 · 仅凭速率吻合不能判定维修来源"></a></p>
+
+</details>
+
+<details>
+<summary><strong>对局曲线、矿气目标与生产加速收益</strong></summary>
+
+**对局曲线 · 定位自己、队友和双方合计的关键 60 秒**
+
+<p align="center"><a href="docs/screenshots/zh/timeline.png"><img src="docs/screenshots/zh/timeline.png" alt="对局曲线 · 定位自己、队友和双方合计的关键 60 秒"></a></p>
+
+**储备目标 · 估计矿气何时达标**
+
+<p align="center"><a href="docs/screenshots/zh/reserve.png"><img src="docs/screenshots/zh/reserve.png" alt="储备目标 · 估计矿气何时达标"></a></p>
+
+**诺娃与凯拉克斯 · 逐项估算时空提速、提速力场与时间波给并行队列带来的收益**
+
+<p align="center"><a href="docs/screenshots/zh/production.png"><img src="docs/screenshots/zh/production.png" alt="诺娃与凯拉克斯 · 逐项估算时空提速、提速力场与时间波给并行队列带来的收益" width="611"></a></p>
+
+</details>
+
+<details>
+<summary><strong>三族语音试听与首次引导</strong></summary>
+
+**语音试听 · 选择泽拉图时，神族播报员为凯拉克斯**
+
+<p align="center"><a href="docs/screenshots/zh/voice.png"><img src="docs/screenshots/zh/voice.png" alt="语音试听 · 选择泽拉图时，神族播报员为凯拉克斯" width="680"></a></p>
+
+**快速上手 · 选择叠加层样式、统计和提醒**
+
+<p align="center"><a href="docs/screenshots/zh/guide.png"><img src="docs/screenshots/zh/guide.png" alt="快速上手 · 选择叠加层样式、统计和提醒" width="536"></a></p>
+
+</details>
+
+<details>
+<summary><strong>录像库、玩家与统计</strong></summary>
+
+**录像库 · 选中对局查看双方指挥官与任务详情**
+
+<p align="center"><a href="docs/screenshots/zh/games-full.png"><img src="docs/screenshots/zh/games-full.png" alt="录像库 · 选中对局查看双方指挥官与任务详情"></a></p>
+
+**玩家 · 查看合作记录，可筛掉不足四分钟的短局**
+
+<p align="center"><a href="docs/screenshots/zh/players.png"><img src="docs/screenshots/zh/players.png" alt="玩家 · 查看合作记录，可筛掉不足四分钟的短局"></a></p>
+
+**统计 · 按地图对比战绩，按地区与难度筛选**
+
+<p align="center"><a href="docs/screenshots/zh/stats.png"><img src="docs/screenshots/zh/stats.png" alt="统计 · 按地图对比战绩，按地区与难度筛选"></a></p>
+
+</details>
 
 ## 对局中能看什么
 
