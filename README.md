@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.7#user-content-cca-20261230-7-en) | [Download for Windows x64](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.7/CXLCoopAnalyzer_2026.12.30.7.zip) |
+| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.15#user-content-cca-20261230-15-en) | [Download for Windows x64](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.15/CXLCoopAnalyzer_2026.12.30.15.zip) |
 | :---: | :---: | :---: | :---: |
 
 **Free to use. Portable. No changes to in-game data.**
@@ -11,7 +11,19 @@ The Windows package includes English and Simplified Chinese text and voice alert
 
 [Screenshots](#user-content-screenshots) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## What’s new in 2026.12.30.7
+## What’s new in 2026.12.30.15
+
+**Know who you’re playing and where within seconds.** CCA shows both commanders, their prestiges and the mission about a second into the match. This used to take about 30 game seconds.
+
+**Attack timers follow your match.** Wave times and directions were rechecked on all 15 missions against each mission’s script. On Malwarfare, The Vermillion Problem, Chain of Ascension and Dead of Night, the countdown moves with the mission’s progress. When the game picks a side only at launch, CCA lists the possible sides.
+
+**You and your ally can pick different difficulties.** CCA reads both and applies the rule each wave uses. This was checked in a Hard and Normal match on Miner Evacuation. Most Casual and Normal schedules come from the mission scripts and haven’t been checked in matches yet.
+
+**Update with one click.** When a newer version is found, click **Update now**. CCA downloads the package from GitHub, checks it, replaces its own files and restarts. If a step fails, your current files stay in place.
+
+Lost matches keep their live damage, and CCA no longer forgets which commander is yours partway through. A new upgrade can take up to 30 game seconds to appear. If both players use commanders of the same race, CCA may not tell them apart in the first match after you start the game. If so, pick yours in Settings.
+
+### Added in 2026.12.30.7
 
 The opening panel now has a **Brief / Full** button with its shortcut written on it. Click it during a match or press **Ctrl+Alt+B**. You don’t need Interactive mode. Only the button takes the mouse, and the rest of the panel stays click-through. CCA saves your choice.
 
@@ -31,12 +43,12 @@ Browse 72 army guides for all 18 commanders. A gold banner highlights upgrade su
 
 ## Start playing
 
-1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.7.zip** from [this release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.7). Choose the Windows ZIP under Assets.
+1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.15.zip** from [this release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.15). Choose the Windows ZIP under Assets.
 2. Extract the entire ZIP to a new folder. Run `CXLCoopAnalyzer.exe`. Keep the companion engine `cca-backend.exe` beside it. Voices are built into the program, so the package has no separate `Voices` folder. Windows 10 or 11 x64 and Microsoft Edge WebView2 are required. No installer or Python is needed.
 3. **Quick start** opens with Modern CCA selected. Switch to Classic CCA or Old SCO if you prefer. You can turn off individual panels and reminders at any time. **Voice & preview → Race voices** lets you preview both languages. In a match the voice follows the interface language.
 4. Start CCA before a mission and leave it open through the results screen. Local settings and history stay in `%LOCALAPPDATA%\CXLCoopAnalyzer` when you replace the program files.
 
-By default, **×** hides the main window and CCA keeps running. Click the tray icon to bring it back, or right-click and choose **Quit**. Upgrading keeps your saved settings.
+By default, **×** hides the main window and CCA keeps running. Click the tray icon to bring it back, or right-click and choose **Quit**. Upgrading keeps your saved settings. From 2026.12.30.10 on, you can use **Update now** inside CCA. From an older version, install by hand once.
 
 If Windows reports an unknown publisher, compare the ZIP’s SHA-256 with the value on the release page. Since 2026.12.29.3, CCA checks [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest) for updates.
 
