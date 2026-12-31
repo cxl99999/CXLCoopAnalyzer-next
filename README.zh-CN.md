@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.25#user-content-cca-20261230-25-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.25/CXLCoopAnalyzer_2026.12.30.25.zip) |
+| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.27#user-content-cca-20261230-27-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.27/CXLCoopAnalyzer_2026.12.30.27.zip) |
 | :---: | :---: | :---: | :---: |
 
 **免费使用，绿色免安装，不修改任何游戏内数据。**
@@ -11,7 +11,13 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 [界面实览](#user-content-screenshots) · [蓝奏云备用下载](https://wwauj.lanzouc.com/b01jtng6pg)（密码 `h6mn`） · [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## 2026.12.30.25 更新
+## 2026.12.30.27 更新
+
+**敌军空投单独提醒。**往日神庙和亡者之夜有些敌人坐空投仓下来，游戏里不亮普通红点。CCA 用紫色写明「空投」、落点和倒计时，并有语音。
+
+**保存的浮窗截图不再带大片空白。**只保留有面板的部分，背景仍然透明。
+
+### 2026.12.30.25 新增
 
 **独占全屏下，浮窗会自己回来。**按 Alt+Tab 切出去再回来，约 1 秒内回到画面上，游戏不会被挤出全屏。
 
@@ -63,7 +69,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 ## 开始使用
 
-1. 从托盘退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.25#user-content-cca-20261230-25-zh)下载 **CXLCoopAnalyzer_2026.12.30.25.zip**。请在 Assets 中选择 Windows 便携包。
+1. 从托盘退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.27#user-content-cca-20261230-27-zh)下载 **CXLCoopAnalyzer_2026.12.30.27.zip**。请在 Assets 中选择 Windows 便携包。
 2. 完整解压到新文件夹，运行 `CXLCoopAnalyzer.exe`。同目录的 `cca-backend.exe` 是分析引擎，请一并保留。语音已内置在程序里，包里不再有单独的 `Voices` 文件夹。需要 Windows 10 或 11 x64 和 Microsoft Edge WebView2。免安装，无需 Python。
 3. 「快速上手」默认选中 Modern CCA，也可以换成 Classic CCA 或 Old SCO。面板和提醒随时可单独开关。「语音与试听 → 按种族播报」支持分别试听中英文，局中跟随界面语言。
 4. 进入任务前打开 CCA，保持运行到结算。升级时只更换程序文件，本机设置与历史保存在 `%LOCALAPPDATA%\CXLCoopAnalyzer`。
