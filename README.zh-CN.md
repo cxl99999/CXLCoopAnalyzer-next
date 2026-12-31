@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.15#user-content-cca-20261230-15-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.15/CXLCoopAnalyzer_2026.12.30.15.zip) |
+| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.20#user-content-cca-20261230-20-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.20/CXLCoopAnalyzer_2026.12.30.20.zip) |
 | :---: | :---: | :---: | :---: |
 
 **免费使用，绿色免安装，不修改任何游戏内数据。**
@@ -11,15 +11,27 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 [界面实览](#user-content-screenshots) · [蓝奏云备用下载](https://wwauj.lanzouc.com/b01jtng6pg)（密码 `h6mn`） · [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## 2026.12.30.15 更新
+## 2026.12.30.20 更新
+
+**红点会显示 Tier。**T1 到 T7 表示下一波兵种的科技档，数值来自 15 张图的任务脚本。
+
+**语音提前播报。**红点提醒说完时还剩约 15 个游戏秒，升级提醒说完时还剩约 5 秒。
+
+**设置更好找。**设置分成 8 个区，左侧可以直接开关实时伤害、红点与提醒、语音播报和开局指引。浮窗都留在屏幕右侧。
+
+**检测不到对局时会说明原因。**如果星际要用的端口被别的程序占用，CCA 会写出是哪个程序，以及该怎么办。
+
+**更新不再只靠 GitHub。**发现新版后点「立即更新」。连不上 GitHub 时，CCA 会改从自己的备用站 dl.cxlcoop.com 下载。核对 SHA-256 后才替换文件并重启，任何一步失败都会保留现有文件。
+
+**更新时能看到进度。**进度条会显示已下载大小和百分比，直到 CCA 重启。
+
+### 2026.12.30.15 新增
 
 **进图就认出指挥官和地图。**开局约 1 秒就能显示双方指挥官、威望和地图，以前要等约 30 个游戏秒。
 
 **红点倒计时会跟着本局进度走。**15 张地图的进攻时间和方向都对照任务脚本重新核对过。净网行动、熔火危机、升格之链和亡者之夜的倒计时会随任务进度变化。有些波次出兵时才随机选方向，CCA 会列出候选。
 
 **支持两人选不同难度。**CCA 会读出两个难度，按每一波自己的规则判断，已在一局困难加普通的营救矿工里核对。休闲和普通难度的时间大多来自任务脚本，还没有对局核对。
-
-**一键原地更新。**发现新版后点「立即更新」，CCA 会从 GitHub 下载安装包、校验、替换自己的文件并重启。任何一步失败都会保留现有文件。
 
 失败的对局也能保留实时伤害，开局认出的本人指挥官也不会中途丢掉。新点的升级最多要 30 个游戏秒才会显示。启动游戏后的第一局，如果双方是同种族指挥官，仍可能分不清本人，请在设置里手动选择。
 
@@ -43,14 +55,14 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 ## 开始使用
 
-1. 从托盘退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.15#user-content-cca-20261230-15-zh)下载 **CXLCoopAnalyzer_2026.12.30.15.zip**。请在 Assets 中选择 Windows 便携包。
+1. 从托盘退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.20#user-content-cca-20261230-20-zh)下载 **CXLCoopAnalyzer_2026.12.30.20.zip**。请在 Assets 中选择 Windows 便携包。
 2. 完整解压到新文件夹，运行 `CXLCoopAnalyzer.exe`。同目录的 `cca-backend.exe` 是分析引擎，请一并保留。语音已内置在程序里，包里不再有单独的 `Voices` 文件夹。需要 Windows 10 或 11 x64 和 Microsoft Edge WebView2。免安装，无需 Python。
 3. 「快速上手」默认选中 Modern CCA，也可以换成 Classic CCA 或 Old SCO。面板和提醒随时可单独开关。「语音与试听 → 按种族播报」支持分别试听中英文，局中跟随界面语言。
 4. 进入任务前打开 CCA，保持运行到结算。升级时只更换程序文件，本机设置与历史保存在 `%LOCALAPPDATA%\CXLCoopAnalyzer`。
 
 默认情况下，点击主窗口的 **×** 会将 CCA 最小化到系统托盘，程序继续在后台运行。单击托盘图标恢复窗口，右键选择「退出」关闭程序。升级保留原有设置。从 2026.12.30.10 起，可以在 CCA 里点「立即更新」升级，更早的版本需要手动安装一次。
 
-若 Windows 提示未知发布者，请核对发布页列出的 ZIP 文件 SHA-256。从 2026.12.29.3 起，内置更新检查指向[本仓库发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest)。
+若 Windows 提示未知发布者，请核对发布页列出的 ZIP 文件 SHA-256。从 2026.12.29.3 起，内置更新检查指向[本仓库发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest)。从 2026.12.30.20 起，连不上 GitHub 时会改问 dl.cxlcoop.com。
 
 <a id="screenshots"></a>
 
