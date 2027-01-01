@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.28#user-content-cca-20261230-28-en) | [Download from Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh) |
+| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.30#user-content-cca-20261230-30-en) | [Download from Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh) |
 | :---: | :---: | :---: | :---: |
 
 **Free to use. Portable. No changes to in-game data.**
@@ -9,9 +9,19 @@ CXL Coop Analyzer (CCA) helps you review StarCraft II Co-op replays and compare 
 
 The Windows package includes English and Simplified Chinese text and voice alerts. Choose **English** at startup or click **EN** in the lower left to switch languages.
 
-[Screenshots](#user-content-screenshots) · [Backup download on GitHub](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.28/CXLCoopAnalyzer_2026.12.30.28.zip) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
+[Screenshots](#user-content-screenshots) · [Backup download on GitHub](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.30/CXLCoopAnalyzer_2026.12.30.30.zip) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## What’s new in 2026.12.30.28
+## What’s new in 2026.12.30.30
+
+**Updates come from the fastest source for you.** CCA starts GitHub, Gitee and Cloudflare together, compares them for about four seconds and continues with the one that will finish first. If it slows down or stops, CCA switches. Gitee is hosted in mainland China and works there without a VPN. This update itself still downloads the old way.
+
+### Added in 2026.12.30.29
+
+**Updates no longer wait for the match to end.** Select Update now during a match and CCA installs the new version and restarts. Nothing is downloaded until you select it.
+
+**Sides as clock positions, if you like.** In Settings → Match reminders the overlay can write “7 o’clock” instead of “SW”, or both.
+
+### Changed in 2026.12.30.28
 
 **No more browser menu on the overlay.** Right-clicking a panel no longer opens a menu with Back, Refresh and Print. Panels still move with the left button in Interactive mode.
 
@@ -43,7 +53,7 @@ Attack waves show their tier, T1 to T7, taken from the scripts of all 15 mission
 
 If another program uses the port StarCraft II needs, CCA names it and tells you what to do.
 
-When a newer version is found, click **Update now**. If GitHub can’t be reached or is very slow, CCA downloads the package from its own site, dl.cxlcoop.com. It checks the SHA-256, replaces its own files and restarts. If a step fails, your current files stay in place. A progress bar shows the size and percentage.
+When a newer version is found, click **Update now**. CCA compares GitHub, Gitee and Cloudflare (dl.cxlcoop.com and cca-download.pages.dev) and downloads from the one that will finish first. It checks the SHA-256, replaces its own files and restarts. If a step fails, your current files stay in place. A progress bar shows the size and percentage.
 
 ### Added in 2026.12.30.15
 
@@ -75,14 +85,14 @@ Browse 72 army guides for all 18 commanders. A gold banner highlights upgrade su
 
 ## Start playing
 
-1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.28.zip** from [Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh). If Google Drive isn’t available, use [the GitHub release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.28) and choose the Windows ZIP under Assets.
+1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.30.zip** from [Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh). If Google Drive isn’t available, use [the GitHub release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.30) and choose the Windows ZIP under Assets.
 2. Extract the entire ZIP to a new folder. Run `CXLCoopAnalyzer.exe`. Keep the companion engine `cca-backend.exe` beside it. Voices are built into the program, so the package has no separate `Voices` folder. Windows 10 or 11 x64 and Microsoft Edge WebView2 are required. No installer or Python is needed.
 3. **Quick start** opens with Modern CCA selected. Switch to Classic CCA or Old SCO if you prefer. You can turn off individual panels and reminders at any time. **Voice & preview → Race voices** lets you preview both languages. In a match the voice follows the interface language.
 4. Start CCA before a mission and leave it open through the results screen. Local settings and history stay in `%LOCALAPPDATA%\CXLCoopAnalyzer` when you replace the program files.
 
 By default, **×** hides the main window and CCA keeps running. Click the tray icon to bring it back, or right-click and choose **Quit**. Upgrading keeps your saved settings. From 2026.12.30.10 on, you can use **Update now** inside CCA. From an older version, install by hand once.
 
-If Windows reports an unknown publisher, compare the ZIP’s SHA-256 with the value on the release page. Since 2026.12.29.3, CCA checks [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest) for updates. Since 2026.12.30.20 it asks dl.cxlcoop.com if GitHub can’t be reached.
+If Windows reports an unknown publisher, compare the ZIP’s SHA-256 with the value on the release page. Since 2026.12.29.3, CCA checks [this repository’s releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest) for updates. Since 2026.12.30.30 it also asks [Gitee](https://gitee.com/cxl999_cxl/cxlcoop-analyzer/releases), dl.cxlcoop.com and cca-download.pages.dev.
 
 <a id="screenshots"></a>
 
@@ -299,7 +309,7 @@ A separate engine analyzes replays, SC2’s local game clock and temporary sync 
 
 | Choice | What it shares if enabled |
 | --- | --- |
-| Device and usage statistics | App and OS versions, display and hardware details, selected settings, usage summaries, and local SC2 account IDs, names, previous names and regions. |
+| Device and usage statistics | App and OS versions, display and hardware details, selected settings, usage summaries, the source of the last update, and local SC2 account IDs, names, previous names and regions. |
 | Match records | Eligible past and new official co-op match summaries. These may include match time, mission, outcome, difficulty, mutators, commanders, levels, prestige, mastery, APM, kills, idle time, departure time and **both players’ account IDs and names**. |
 | Error reports | Diagnostic reports if you enable them separately. You can also send feedback manually. Review any screenshots before sending. |
 

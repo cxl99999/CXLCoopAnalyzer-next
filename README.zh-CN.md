@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.28#user-content-cca-20261230-28-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.28/CXLCoopAnalyzer_2026.12.30.28.zip) |
+| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.30#user-content-cca-20261230-30-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.30/CXLCoopAnalyzer_2026.12.30.30.zip) |
 | :---: | :---: | :---: | :---: |
 
 **免费使用，绿色免安装，不修改任何游戏内数据。**
@@ -9,9 +9,19 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 同一份 Windows 便携包提供中英文界面和语音。首次启动可选择语言，之后可在主窗口左下角随时切换。
 
-[界面实览](#user-content-screenshots) · [蓝奏云备用下载](https://wwauj.lanzouc.com/b01jtng6pg)（密码 `h6mn`） · [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
+[界面实览](#user-content-screenshots) · [Gitee 国内下载](https://gitee.com/cxl999_cxl/cxlcoop-analyzer/releases) · [蓝奏云备用下载](https://wwauj.lanzouc.com/b01jtng6pg)（密码 `h6mn`） · [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## 2026.12.30.28 更新
+## 2026.12.30.30 更新
+
+**自动更新会挑对你最快的线路。**GitHub、Gitee、Cloudflare 一起开始下载，比大约 4 秒，由最先能下完的那条继续，中途变慢或断开会自动换线。Gitee 的服务器在中国大陆，不用 VPN 也能下载。升级到这一版时，用的还是旧的下载方式。
+
+### 2026.12.30.29 新增
+
+**对局中也能升级。**点「立即更新」就直接下载、安装并重启，不用等对局结束。不点就不会下载。
+
+**方向改成「左上、右下」。**不再写「西北、东南」，中文语音也重新录过。也可以在「设置 → 局内定时提醒」里改成「7点钟」这种写法，或者两种一起显示。
+
+### 2026.12.30.28 更新
 
 **浮窗上点右键不再弹菜单。**以前会弹出带「返回、刷新、打印」的网页菜单。「可交互」模式下仍然用左键拖动面板。
 
@@ -43,7 +53,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 如果星际要用的端口被别的程序占用，CCA 会写出是哪个程序，以及该怎么办。
 
-发现新版后点「立即更新」。连不上 GitHub 或速度很慢时，CCA 会改从自己的备用站 dl.cxlcoop.com 下载。核对 SHA-256 后才替换文件并重启，任何一步失败都会保留现有文件。进度条会显示已下载大小和百分比。
+发现新版后点「立即更新」。CCA 会比较 GitHub、Gitee 和 Cloudflare（dl.cxlcoop.com、cca-download.pages.dev）的速度，从最先能下完的那条下载。核对 SHA-256 后才替换文件并重启，任何一步失败都会保留现有文件。进度条会显示已下载大小和百分比。
 
 ### 2026.12.30.15 新增
 
@@ -75,14 +85,14 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 ## 开始使用
 
-1. 从托盘退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.28#user-content-cca-20261230-28-zh)下载 **CXLCoopAnalyzer_2026.12.30.28.zip**。请在 Assets 中选择 Windows 便携包。
+1. 从托盘退出旧版，从[本次发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.30#user-content-cca-20261230-30-zh)下载 **CXLCoopAnalyzer_2026.12.30.30.zip**。请在 Assets 中选择 Windows 便携包。GitHub 打不开时，可以从 [Gitee 发布页](https://gitee.com/cxl999_cxl/cxlcoop-analyzer/releases)下载同一个包。
 2. 完整解压到新文件夹，运行 `CXLCoopAnalyzer.exe`。同目录的 `cca-backend.exe` 是分析引擎，请一并保留。语音已内置在程序里，包里不再有单独的 `Voices` 文件夹。需要 Windows 10 或 11 x64 和 Microsoft Edge WebView2。免安装，无需 Python。
 3. 「快速上手」默认选中 Modern CCA，也可以换成 Classic CCA 或 Old SCO。面板和提醒随时可单独开关。「语音与试听 → 按种族播报」支持分别试听中英文，局中跟随界面语言。
 4. 进入任务前打开 CCA，保持运行到结算。升级时只更换程序文件，本机设置与历史保存在 `%LOCALAPPDATA%\CXLCoopAnalyzer`。
 
 默认情况下，点击主窗口的 **×** 会将 CCA 最小化到系统托盘，程序继续在后台运行。单击托盘图标恢复窗口，右键选择「退出」关闭程序。升级保留原有设置。从 2026.12.30.10 起，可以在 CCA 里点「立即更新」升级，更早的版本需要手动安装一次。
 
-若 Windows 提示未知发布者，请核对发布页列出的 ZIP 文件 SHA-256。从 2026.12.29.3 起，内置更新检查指向[本仓库发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest)。从 2026.12.30.20 起，连不上 GitHub 时会改问 dl.cxlcoop.com。
+若 Windows 提示未知发布者，请核对发布页列出的 ZIP 文件 SHA-256。从 2026.12.29.3 起，内置更新检查指向[本仓库发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/latest)。从 2026.12.30.30 起，还会同时问 [Gitee](https://gitee.com/cxl999_cxl/cxlcoop-analyzer/releases)、dl.cxlcoop.com 和 cca-download.pages.dev。
 
 <a id="screenshots"></a>
 
@@ -299,7 +309,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 | 项目 | 授权后可能发送的内容 |
 | --- | --- |
-| 设备和使用统计 | 软件与系统版本、显示和硬件概况、部分设置、使用摘要，以及本机星际 II 账号的编号、昵称、曾用名和地区。 |
+| 设备和使用统计 | 软件与系统版本、显示和硬件概况、部分设置、使用摘要、上次更新走的下载线路，以及本机星际 II 账号的编号、昵称、曾用名和地区。 |
 | 对局记录 | 符合条件的历史和新官方合作对局摘要。可含对局时间、地图、胜负、难度、因子、指挥官、等级、威望、精通、APM、击杀、无操作时长、离开时间，以及**双方账号编号和名字**。 |
 | 错误报告 | 单独开启后提交错误诊断。也可以在反馈页主动发送问题，发送前请检查所附截图。 |
 
