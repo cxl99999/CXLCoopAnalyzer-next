@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.27#user-content-cca-20261230-27-en) | [Download from Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh) |
+| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.28#user-content-cca-20261230-28-en) | [Download from Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh) |
 | :---: | :---: | :---: | :---: |
 
 **Free to use. Portable. No changes to in-game data.**
@@ -9,9 +9,15 @@ CXL Coop Analyzer (CCA) helps you review StarCraft II Co-op replays and compare 
 
 The Windows package includes English and Simplified Chinese text and voice alerts. Choose **English** at startup or click **EN** in the lower left to switch languages.
 
-[Screenshots](#user-content-screenshots) · [Backup download on GitHub](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.27/CXLCoopAnalyzer_2026.12.30.27.zip) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
+[Screenshots](#user-content-screenshots) · [Backup download on GitHub](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.28/CXLCoopAnalyzer_2026.12.30.28.zip) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## What’s new in 2026.12.30.27
+## What’s new in 2026.12.30.28
+
+**No more browser menu on the overlay.** Right-clicking a panel no longer opens a menu with Back, Refresh and Print. Panels still move with the left button in Interactive mode.
+
+**“Pass through” stays on.** Switching between Brief and Full no longer brings Interactive mode back. The first drag after turning Interactive mode on now works too.
+
+### Added in 2026.12.30.27
 
 **Enemy drops get their own warning.** On Temple of the Past and Dead of Night, some enemies land by drop pod without the usual red marker. CCA shows them as “Drop” in purple, with the place, a countdown and a voice alert.
 
@@ -69,7 +75,7 @@ Browse 72 army guides for all 18 commanders. A gold banner highlights upgrade su
 
 ## Start playing
 
-1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.27.zip** from [Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh). If Google Drive isn’t available, use [the GitHub release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.27) and choose the Windows ZIP under Assets.
+1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.28.zip** from [Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh). If Google Drive isn’t available, use [the GitHub release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.28) and choose the Windows ZIP under Assets.
 2. Extract the entire ZIP to a new folder. Run `CXLCoopAnalyzer.exe`. Keep the companion engine `cca-backend.exe` beside it. Voices are built into the program, so the package has no separate `Voices` folder. Windows 10 or 11 x64 and Microsoft Edge WebView2 are required. No installer or Python is needed.
 3. **Quick start** opens with Modern CCA selected. Switch to Classic CCA or Old SCO if you prefer. You can turn off individual panels and reminders at any time. **Voice & preview → Race voices** lets you preview both languages. In a match the voice follows the interface language.
 4. Start CCA before a mission and leave it open through the results screen. Local settings and history stay in `%LOCALAPPDATA%\CXLCoopAnalyzer` when you replace the program files.
