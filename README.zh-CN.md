@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.30#user-content-cca-20261230-30-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.30/CXLCoopAnalyzer_2026.12.30.30.zip) |
+| [English](README.md) | **简体中文** | [版本说明](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.31#user-content-cca-20261230-31-zh) | [下载 Windows x64 版](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.31/CXLCoopAnalyzer_2026.12.30.31.zip) |
 | :---: | :---: | :---: | :---: |
 
 **免费使用，绿色免安装，不修改任何游戏内数据。**
@@ -11,9 +11,13 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 [界面实览](#user-content-screenshots) · [**Gitee 国内下载**](https://gitee.com/cxl999_cxl/cxlcoop-analyzer/releases/latest)（不用登录） · [蓝奏云备用下载](https://wwauj.lanzouc.com/b01jtng6pg)（密码 `h6mn`） · [主页](https://cxlcoop.com) · [合作贡献排行榜](https://rank.cxlcoop.com) · [全部版本](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## 2026.12.30.30 更新
+## 2026.12.30.31 更新
 
-**自动更新会挑对你最快的线路。** GitHub、Gitee、Cloudflare 一起开始下载，比大约 4 秒，由最先能下完的那条继续，中途变慢或断开会自动换线。Gitee 的服务器在中国大陆，不用 VPN 也能下载。升级到这一版时，用的还是旧的下载方式。
+**更新失败时，改为打开 Gitee 下载页。** 检查更新或安装失败时，中文版以前会打开蓝奏云，现在打开 Gitee，不用登录，也不用提取码。其他功能没有变化。
+
+### 2026.12.30.30 更新
+
+**自动更新会挑对你最快的线路。** GitHub、Gitee、Cloudflare 一起开始下载，比大约 4 秒，由最先能下完的那条继续，中途变慢或断开会自动换线。Gitee 的服务器在中国大陆，不用 VPN 也能下载。从 2026.12.30.29 或更早的版本升上来时，这一次用的还是旧的下载方式。
 
 ### 2026.12.30.29 新增
 
@@ -85,7 +89,7 @@ CXL Coop Analyzer（CCA）是《星际争霸 II》合作任务的录像分析和
 
 ## 开始使用
 
-1. 从托盘退出旧版，从 [Gitee 发布页](https://gitee.com/cxl999_cxl/cxlcoop-analyzer/releases/latest)下载 **CXLCoopAnalyzer_2026.12.30.30.zip**，不用登录，请选择 Windows 便携包，不要选「Source code」。也可以从 [GitHub 发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.30#user-content-cca-20261230-30-zh)的 Assets 中下载同一个包。
+1. 从托盘退出旧版，从 [Gitee 发布页](https://gitee.com/cxl999_cxl/cxlcoop-analyzer/releases/latest)下载 **CXLCoopAnalyzer_2026.12.30.31.zip**，不用登录，请选择 Windows 便携包，不要选「Source code」。也可以从 [GitHub 发布页](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.31#user-content-cca-20261230-31-zh)的 Assets 中下载同一个包。
 2. 完整解压到新文件夹，运行 `CXLCoopAnalyzer.exe`。同目录的 `cca-backend.exe` 是分析引擎，请一并保留。语音已内置在程序里，包里不再有单独的 `Voices` 文件夹。需要 Windows 10 或 11 x64 和 Microsoft Edge WebView2。免安装，无需 Python。
 3. 「快速上手」默认选中 Modern CCA，也可以换成 Classic CCA 或 Old SCO。面板和提醒随时可单独开关。「语音与试听 → 按种族播报」支持分别试听中英文，局中跟随界面语言。
 4. 进入任务前打开 CCA，保持运行到结算。升级时只更换程序文件，本机设置与历史保存在 `%LOCALAPPDATA%\CXLCoopAnalyzer`。
