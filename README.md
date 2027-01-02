@@ -1,17 +1,23 @@
 # CXL Coop Analyzer
 
-| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.34#user-content-cca-20261230-34-en) | [Download from Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh) |
+| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.35#user-content-cca-20261230-35-en) | [Download from Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh) |
 | :---: | :---: | :---: | :---: |
 
 **Free to use. Portable. No changes to in-game data.**
 
 CXL Coop Analyzer (CCA) helps you review StarCraft II Co-op replays and compare both commanders during a mission. Extract the ZIP and launch the app. CCA reads local match data and displays it in a separate overlay. It does not change game files or in-game values, inject code, access SC2 process memory or issue orders for you.
 
-CCA speaks eight languages: English, 简体中文, 繁體中文, 한국어, Русский, Español, Deutsch and Français. Choose yours at the first start or with the globe at the top left. Voice alerts are in English and Chinese; the other languages use the English voices.
+CCA speaks all twelve languages of the StarCraft II client: English, 简体中文, 繁體中文, 한국어, Русский, Español, Español (LatAm), Deutsch, Français, Polski, Português (Brasil) and Italiano. Choose yours at the first start or with the globe at the top left. Voice alerts are in English and Chinese; the other languages use the English voices.
 
-[Screenshots](#user-content-screenshots) · [Backup download on GitHub](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.34/CXLCoopAnalyzer_2026.12.30.34.zip) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
+[Screenshots](#user-content-screenshots) · [Backup download on GitHub](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.35/CXLCoopAnalyzer_2026.12.30.35.zip) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## What’s new in 2026.12.30.34
+## What’s new in 2026.12.30.35
+
+**Every language of the StarCraft II client.** Polish, Brazilian Portuguese, Italian and Latin American Spanish are new, which makes twelve. Names come from the official client. The list at the top left now has a search box.
+
+**Tell us if a translation sounds wrong.** Except in English and Simplified Chinese, parts of the interface are machine-translated. Use the Feedback page, and leave your email address or Discord name if you would like an answer.
+
+### New in 2026.12.30.34
 
 **Six more languages.** Traditional Chinese, Korean, Russian, Spanish, German and French join English and Simplified Chinese. Use the globe at the top left of the window. Names of commanders, maps, units and mutators are the official ones of your StarCraft II client.
 
@@ -103,7 +109,7 @@ Browse 72 army guides for all 18 commanders. A gold banner highlights upgrade su
 
 ## Start playing
 
-1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.34.zip** from [Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh). If Google Drive isn’t available, use [the GitHub release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.34) and choose the Windows ZIP under Assets.
+1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.35.zip** from [Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh). If Google Drive isn’t available, use [the GitHub release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.35) and choose the Windows ZIP under Assets.
 2. Extract the entire ZIP to a new folder. Run `CXLCoopAnalyzer.exe`. Keep the companion engine `cca-backend.exe` beside it. Voices are built into the program, so the package has no separate `Voices` folder. Windows 10 or 11 x64 and Microsoft Edge WebView2 are required. No installer or Python is needed.
 3. **Quick start** opens with Modern CCA selected. Switch to Classic CCA or Old SCO if you prefer. You can turn off individual panels and reminders at any time. **Voice & preview → Race voices** lets you preview the English and Chinese voices. In a match you hear Chinese with the Simplified Chinese interface and English with all others.
 4. Start CCA before a mission and leave it open through the results screen. Local settings and history stay in `%LOCALAPPDATA%\CXLCoopAnalyzer` when you replace the program files.
