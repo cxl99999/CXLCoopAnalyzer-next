@@ -1,6 +1,6 @@
 # CXL Coop Analyzer
 
-| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.31#user-content-cca-20261230-31-en) | [Download from Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh) |
+| **English** | [简体中文](README.zh-CN.md) | [Release notes](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.32#user-content-cca-20261230-32-en) | [Download from Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh) |
 | :---: | :---: | :---: | :---: |
 
 **Free to use. Portable. No changes to in-game data.**
@@ -9,11 +9,13 @@ CXL Coop Analyzer (CCA) helps you review StarCraft II Co-op replays and compare 
 
 The Windows package includes English and Simplified Chinese text and voice alerts. Choose **English** at startup or click **EN** in the lower left to switch languages.
 
-[Screenshots](#user-content-screenshots) · [Backup download on GitHub](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.31/CXLCoopAnalyzer_2026.12.30.31.zip) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
+[Screenshots](#user-content-screenshots) · [Backup download on GitHub](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/download/v2026.12.30.32/CXLCoopAnalyzer_2026.12.30.32.zip) · [Website](https://cxlcoop.com) · [Contribution rankings](https://rank.cxlcoop.com) · [All releases](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases)
 
-## What’s new in 2026.12.30.31
+## What’s new in 2026.12.30.32
 
-**Chinese interface: Gitee when an update fails.** If CCA can’t check for updates or install one, it opens the download page on Gitee instead of Lanzou. The English interface still opens GitHub. Nothing else changed.
+**If an update fails, the faster page opens.** Updates come from the fastest source in both languages. If one can’t be installed, CCA opens the faster of GitHub and Gitee, whichever language you use.
+
+**Both download buttons are always there.** The update notice offers GitHub and Gitee side by side, also after a failed check. Both have the same package.
 
 ### Added in 2026.12.30.30
 
@@ -89,7 +91,7 @@ Browse 72 army guides for all 18 commanders. A gold banner highlights upgrade su
 
 ## Start playing
 
-1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.31.zip** from [Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh). If Google Drive isn’t available, use [the GitHub release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.31) and choose the Windows ZIP under Assets.
+1. Quit any earlier copy from the system tray. Download **CXLCoopAnalyzer_2026.12.30.32.zip** from [Google Drive](https://drive.google.com/drive/folders/1gxvq0c9P5Z5rAfXm7b7Y77GtOoS0Gibh). If Google Drive isn’t available, use [the GitHub release](https://github.com/cxl99999/CXLCoopAnalyzer-next/releases/tag/v2026.12.30.32) and choose the Windows ZIP under Assets.
 2. Extract the entire ZIP to a new folder. Run `CXLCoopAnalyzer.exe`. Keep the companion engine `cca-backend.exe` beside it. Voices are built into the program, so the package has no separate `Voices` folder. Windows 10 or 11 x64 and Microsoft Edge WebView2 are required. No installer or Python is needed.
 3. **Quick start** opens with Modern CCA selected. Switch to Classic CCA or Old SCO if you prefer. You can turn off individual panels and reminders at any time. **Voice & preview → Race voices** lets you preview both languages. In a match the voice follows the interface language.
 4. Start CCA before a mission and leave it open through the results screen. Local settings and history stay in `%LOCALAPPDATA%\CXLCoopAnalyzer` when you replace the program files.
